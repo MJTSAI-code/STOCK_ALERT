@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-01T07:18:18.785694+08:00",
-  "next_update_at": "2026-12-01T00:00:00Z",
+  "updated_at": "2026-12-01T07:36:55.453870+08:00",
+  "next_update_at": "2026-12-01T00:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,21 +19,21 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 486.82,
-        "d": -0.38,
-        "dp": -0.078,
+        "c": 486.2,
+        "d": -1.0,
+        "dp": -0.2056,
         "regular": 487.2,
         "reg_d": -5.65,
         "reg_dp": -1.1464,
         "pre": null,
-        "post": 486.82,
+        "post": 486.2,
         "prev_close": 492.85,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Is oversupply contributing to rising GPU prices, falling token costs?",
-          "datetime": 1796080698,
+          "datetime": 1796081815,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html"
         }
@@ -42,21 +42,21 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 152.7,
-        "d": 0.15,
-        "dp": 0.0983,
+        "c": 152.21,
+        "d": -0.34,
+        "dp": -0.2229,
         "regular": 152.55,
         "reg_d": 2.06,
         "reg_dp": 1.3689,
         "pre": null,
-        "post": 152.7,
+        "post": 152.21,
         "prev_close": 150.49,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
-          "datetime": 1796080698,
+          "datetime": 1796081815,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
         }
@@ -65,21 +65,21 @@
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 90.75,
-        "d": 0.07,
-        "dp": 0.0772,
+        "c": 90.8,
+        "d": 0.12,
+        "dp": 0.1323,
         "regular": 90.68,
         "reg_d": -2.12,
         "reg_dp": -2.2845,
         "pre": null,
-        "post": 90.75,
+        "post": 90.8,
         "prev_close": 92.8,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally—and a Software Downturn",
-          "datetime": 1796080698,
+          "datetime": 1796081815,
           "source": "Yahoo Finance",
           "url": "https://www.barrons.com/articles/anthropic-claude-in-house-software-stocks-c41a215a?siteid=yhoof2&yptr=yahoo"
         }
@@ -88,21 +88,21 @@
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 368.7,
-        "d": 3.33,
-        "dp": 0.9114,
+        "c": 367.81,
+        "d": 2.44,
+        "dp": 0.6686,
         "regular": 365.37,
         "reg_d": 12.03,
         "reg_dp": 3.4047,
         "pre": null,
-        "post": 368.7,
+        "post": 367.81,
         "prev_close": 353.34,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds",
-          "datetime": 1796080698,
+          "datetime": 1796081815,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-officially-224053160.html"
         }
@@ -111,21 +111,21 @@
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 147.59,
-        "d": 2.66,
-        "dp": 1.8354,
+        "c": 147.1,
+        "d": 2.17,
+        "dp": 1.4973,
         "regular": 144.93,
         "reg_d": 4.39,
         "reg_dp": 3.1237,
         "pre": null,
-        "post": 147.59,
+        "post": 147.1,
         "prev_close": 140.54,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Is Jensen Huang's week in Washington a clearing event?",
-          "datetime": 1796080698,
+          "datetime": 1796081815,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html"
         }
@@ -134,21 +134,21 @@
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 697.5,
-        "d": 7.04,
-        "dp": 1.0196,
+        "c": 695.4,
+        "d": 4.94,
+        "dp": 0.7155,
         "regular": 690.46,
         "reg_d": 43.51,
         "reg_dp": 6.7254,
         "pre": null,
-        "post": 697.5,
+        "post": 695.4,
         "prev_close": 646.95,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
-          "datetime": 1796080698,
+          "datetime": 1796081815,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
         }
@@ -157,21 +157,21 @@
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 90.06,
-        "d": 0.23,
-        "dp": 0.256,
+        "c": 89.95,
+        "d": 0.12,
+        "dp": 0.1336,
         "regular": 89.83,
         "reg_d": 4.47,
         "reg_dp": 5.2366,
         "pre": null,
-        "post": 90.06,
+        "post": 89.95,
         "prev_close": 85.36,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
-          "datetime": 1796080698,
+          "datetime": 1796081815,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
         }
@@ -180,21 +180,21 @@
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 137.07,
-        "d": -0.85,
-        "dp": -0.6163,
+        "c": 137.11,
+        "d": -0.81,
+        "dp": -0.5873,
         "regular": 137.92,
         "reg_d": 4.33,
         "reg_dp": 3.2413,
         "pre": null,
-        "post": 137.07,
+        "post": 137.11,
         "prev_close": 133.59,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Could Tesla's China exposure be a roadblock to possible SpaceX merger?",
-          "datetime": 1796080698,
+          "datetime": 1796081815,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/video/could-teslas-china-exposure-be-a-roadblock-to-possible-spacex-merger-181241998.html"
         }
@@ -203,21 +203,21 @@
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.13,
-        "d": 0.05,
-        "dp": 1.2255,
+        "c": 4.11,
+        "d": 0.03,
+        "dp": 0.7525,
         "regular": 4.08,
         "reg_d": -0.02,
         "reg_dp": -0.4878,
         "pre": null,
-        "post": 4.13,
+        "post": 4.11,
         "prev_close": 4.1,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Red Cat Soars 18% as Beaten-Down Drone Stocks Rebound; Unusual Machines Rises 5%, AeroVironment Climbs 4%",
-          "datetime": 1796080698,
+          "datetime": 1796081815,
           "source": "Yahoo Finance",
           "url": "https://247wallst.com/investing/2026/11/30/red-cat-soars-18-as-beaten-down-drone-stocks-rebound-unusual-machines-rises-5-aerovironment-climbs-4/"
         }
@@ -226,21 +226,21 @@
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 171.5,
-        "d": 3.11,
-        "dp": 1.8469,
+        "c": 170.83,
+        "d": 2.44,
+        "dp": 1.449,
         "regular": 168.39,
         "reg_d": -3.78,
         "reg_dp": -2.1955,
         "pre": null,
-        "post": 171.5,
+        "post": 170.83,
         "prev_close": 172.17,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Is Jensen Huang's week in Washington a clearing event?",
-          "datetime": 1796080698,
+          "datetime": 1796081815,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html"
         }
