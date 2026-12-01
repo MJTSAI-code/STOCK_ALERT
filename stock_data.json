@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-02T04:52:33.992137+08:00",
-  "next_update_at": "2026-12-01T21:00:00Z",
+  "updated_at": "2026-12-02T05:58:35.683240+08:00",
+  "next_update_at": "2026-12-01T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,230 +19,230 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 475.47,
-        "d": -11.73,
-        "dp": -2.4076,
-        "regular": 475.47,
-        "reg_d": -11.73,
-        "reg_dp": -2.4076,
+        "c": 476.0,
+        "d": 0.54,
+        "dp": 0.1136,
+        "regular": 475.46,
+        "reg_d": -11.74,
+        "reg_dp": -2.4097,
         "pre": null,
-        "post": null,
+        "post": 476.0,
         "prev_close": 487.2,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Is oversupply contributing to rising GPU prices, falling token costs?",
-          "datetime": 1796083185,
+          "headline": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+          "datetime": 1796162315,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html"
+          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 157.18,
-        "d": 4.63,
-        "dp": 3.0351,
-        "regular": 157.18,
-        "reg_d": 4.63,
-        "reg_dp": 3.0351,
+        "c": 156.72,
+        "d": 0.05,
+        "dp": 0.0315,
+        "regular": 156.67,
+        "reg_d": 4.12,
+        "reg_dp": 2.7008,
         "pre": null,
-        "post": null,
+        "post": 156.72,
         "prev_close": 152.55,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
-          "datetime": 1796083185,
+          "headline": "Nvidia plays nice: A closer look at the Cerebras deal, Jensen Huang, & more",
+          "datetime": 1796162315,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
+          "url": "https://finance.yahoo.com/video/nvidia-plays-nice-a-closer-look-at-the-cerebras-deal-jensen-huang--more-213346108.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 90.52,
-        "d": -0.16,
-        "dp": -0.1764,
-        "regular": 90.52,
-        "reg_d": -0.16,
-        "reg_dp": -0.1764,
+        "c": 90.59,
+        "d": 0.01,
+        "dp": 0.011,
+        "regular": 90.58,
+        "reg_d": -0.1,
+        "reg_dp": -0.1103,
         "pre": null,
-        "post": null,
+        "post": 90.59,
         "prev_close": 90.68,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "3 US Stocks Built To Handle Higher Rates Better Than Most",
-          "datetime": 1796083185,
+          "headline": "Okta Earnings Beat Estimates. The Stock Drops Anyway.",
+          "datetime": 1796162315,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-built-handle-231904162.html"
+          "url": "https://www.barrons.com/articles/okta-earnings-stock-price-fbecfb27?siteid=yhoof2&yptr=yahoo"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 378.0,
-        "d": 12.62,
-        "dp": 3.4554,
-        "regular": 378.0,
-        "reg_d": 12.62,
-        "reg_dp": 3.4554,
+        "c": 377.66,
+        "d": -0.66,
+        "dp": -0.1745,
+        "regular": 378.32,
+        "reg_d": 12.95,
+        "reg_dp": 3.5444,
         "pre": null,
-        "post": null,
+        "post": 377.66,
         "prev_close": 365.37,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds",
-          "datetime": 1796083185,
+          "headline": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
+          "datetime": 1796162315,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-officially-224053160.html"
+          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 153.96,
-        "d": 9.03,
-        "dp": 6.2306,
-        "regular": 153.96,
-        "reg_d": 9.03,
-        "reg_dp": 6.2306,
+        "c": 148.75,
+        "d": -4.92,
+        "dp": -3.2017,
+        "regular": 153.67,
+        "reg_d": 8.74,
+        "reg_dp": 6.0305,
         "pre": null,
-        "post": null,
+        "post": 148.75,
         "prev_close": 144.93,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Is Jensen Huang's week in Washington a clearing event?",
-          "datetime": 1796083185,
+          "headline": "Marvell stock tumbles as Q3 results narrowly top estimates",
+          "datetime": 1796162315,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html"
+          "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 735.02,
-        "d": 44.56,
-        "dp": 6.4537,
-        "regular": 735.02,
-        "reg_d": 44.56,
-        "reg_dp": 6.4537,
+        "c": 724.84,
+        "d": -6.74,
+        "dp": -0.9213,
+        "regular": 731.58,
+        "reg_d": 41.12,
+        "reg_dp": 5.9554,
         "pre": null,
-        "post": null,
+        "post": 724.84,
         "prev_close": 690.46,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
-          "datetime": 1796083185,
+          "headline": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
+          "datetime": 1796162315,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
+          "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 93.47,
-        "d": 3.64,
-        "dp": 4.0577,
-        "regular": 93.47,
-        "reg_d": 3.64,
-        "reg_dp": 4.0577,
+        "c": 92.26,
+        "d": -1.61,
+        "dp": -1.7151,
+        "regular": 93.87,
+        "reg_d": 4.04,
+        "reg_dp": 4.4974,
         "pre": null,
-        "post": null,
+        "post": 92.26,
         "prev_close": 89.83,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
-          "datetime": 1796083185,
+          "headline": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
+          "datetime": 1796162315,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
+          "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 138.49,
-        "d": 0.57,
-        "dp": 0.4097,
-        "regular": 138.49,
-        "reg_d": 0.57,
-        "reg_dp": 0.4097,
+        "c": 136.95,
+        "d": -0.55,
+        "dp": -0.4,
+        "regular": 137.5,
+        "reg_d": -0.42,
+        "reg_dp": -0.3045,
         "pre": null,
-        "post": null,
+        "post": 136.95,
         "prev_close": 137.92,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Could Tesla's China exposure be a roadblock to possible SpaceX merger?",
-          "datetime": 1796083185,
+          "headline": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
+          "datetime": 1796162315,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/could-teslas-china-exposure-be-a-roadblock-to-possible-spacex-merger-181241998.html"
+          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.35,
-        "d": 0.27,
-        "dp": 6.6176,
-        "regular": 4.35,
-        "reg_d": 0.27,
-        "reg_dp": 6.6176,
+        "c": 4.3,
+        "d": -0.01,
+        "dp": -0.232,
+        "regular": 4.31,
+        "reg_d": 0.23,
+        "reg_dp": 5.6373,
         "pre": null,
-        "post": null,
+        "post": 4.3,
         "prev_close": 4.08,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Red Cat Soars 18% as Beaten-Down Drone Stocks Rebound; Unusual Machines Rises 5%, AeroVironment Climbs 4%",
-          "datetime": 1796083185,
+          "headline": "Red Cat Had a Nasty November, but It’s Up 10% Today. Is $2.50 the ‘Permanent Floor’ for RCAT Stock?",
+          "datetime": 1796162315,
           "source": "Yahoo Finance",
-          "url": "https://247wallst.com/investing/2026/11/30/red-cat-soars-18-as-beaten-down-drone-stocks-rebound-unusual-machines-rises-5-aerovironment-climbs-4/"
+          "url": "https://247wallst.com/investing/2026/12/01/red-cat-had-a-nasty-november-but-its-up-10-today-is-2-50-the-permanent-floor-for-rcat-stock/"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 181.04,
-        "d": 12.65,
-        "dp": 7.5123,
-        "regular": 181.04,
-        "reg_d": 12.65,
-        "reg_dp": 7.5123,
+        "c": 180.99,
+        "d": 0.44,
+        "dp": 0.2437,
+        "regular": 180.55,
+        "reg_d": 12.16,
+        "reg_dp": 7.2213,
         "pre": null,
-        "post": null,
+        "post": 180.99,
         "prev_close": 168.39,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Is Jensen Huang's week in Washington a clearing event?",
-          "datetime": 1796083185,
+          "headline": "Palantir bears are winning in 2026. One Wall Street analyst isn't buying it",
+          "datetime": 1796162315,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html"
+          "url": "https://finance.yahoo.com/markets/stocks/article/palantir-bears-are-winning-in-2026-one-wall-street-analyst-isnt-buying-it-100620155.html"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-01",
+    "morning": "2026-12-02",
     "evening": "2026-12-01"
   }
 }
