@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-01T18:12:28.455581+08:00",
-  "next_update_at": "2026-12-01T11:00:00Z",
+  "updated_at": "2026-12-01T18:30:39.595976+08:00",
+  "next_update_at": "2026-12-01T11:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,13 +19,13 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 485.8,
-        "d": -1.4,
-        "dp": -0.2874,
+        "c": 486.04,
+        "d": -1.16,
+        "dp": -0.2381,
         "regular": 487.2,
         "reg_d": -5.65,
         "reg_dp": -1.1464,
-        "pre": 485.8,
+        "pre": 486.04,
         "post": null,
         "prev_close": 492.85,
         "phase": "盤前"
@@ -42,13 +42,13 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 156.59,
-        "d": 4.04,
-        "dp": 2.6483,
+        "c": 156.33,
+        "d": 3.78,
+        "dp": 2.4779,
         "regular": 152.55,
         "reg_d": 2.06,
         "reg_dp": 1.3689,
-        "pre": 156.59,
+        "pre": 156.33,
         "post": null,
         "prev_close": 150.49,
         "phase": "盤前"
@@ -65,13 +65,13 @@
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 91.11,
-        "d": 0.54,
-        "dp": 0.5962,
+        "c": 91.09,
+        "d": 0.52,
+        "dp": 0.5741,
         "regular": 90.68,
         "reg_d": -2.12,
         "reg_dp": -2.2845,
-        "pre": 91.11,
+        "pre": 91.09,
         "post": null,
         "prev_close": 92.8,
         "phase": "盤前"
@@ -88,13 +88,13 @@
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 370.0,
-        "d": 4.99,
-        "dp": 1.3671,
+        "c": 369.5,
+        "d": 4.49,
+        "dp": 1.2301,
         "regular": 365.37,
         "reg_d": 12.03,
         "reg_dp": 3.4047,
-        "pre": 370.0,
+        "pre": 369.5,
         "post": null,
         "prev_close": 353.34,
         "phase": "盤前"
@@ -111,13 +111,13 @@
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 148.35,
-        "d": 3.42,
-        "dp": 2.3592,
+        "c": 148.5,
+        "d": 3.57,
+        "dp": 2.4633,
         "regular": 144.93,
         "reg_d": 4.39,
         "reg_dp": 3.1237,
-        "pre": 148.35,
+        "pre": 148.5,
         "post": null,
         "prev_close": 140.54,
         "phase": "盤前"
@@ -134,13 +134,13 @@
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 702.67,
-        "d": 12.21,
-        "dp": 1.7691,
+        "c": 702.97,
+        "d": 12.51,
+        "dp": 1.8114,
         "regular": 690.46,
         "reg_d": 43.51,
         "reg_dp": 6.7254,
-        "pre": 702.67,
+        "pre": 702.97,
         "post": null,
         "prev_close": 646.95,
         "phase": "盤前"
@@ -157,13 +157,13 @@
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 90.28,
-        "d": 0.45,
-        "dp": 0.5009,
+        "c": 90.4,
+        "d": 0.57,
+        "dp": 0.6345,
         "regular": 89.83,
         "reg_d": 4.47,
         "reg_dp": 5.2366,
-        "pre": 90.28,
+        "pre": 90.4,
         "post": null,
         "prev_close": 85.36,
         "phase": "盤前"
@@ -180,13 +180,13 @@
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 137.88,
-        "d": -0.04,
-        "dp": -0.029,
+        "c": 138.1,
+        "d": 0.18,
+        "dp": 0.1305,
         "regular": 137.92,
         "reg_d": 4.33,
         "reg_dp": 3.2413,
-        "pre": 137.88,
+        "pre": 138.1,
         "post": null,
         "prev_close": 133.59,
         "phase": "盤前"
@@ -226,13 +226,13 @@
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 170.3,
-        "d": 1.91,
-        "dp": 1.1343,
+        "c": 170.6,
+        "d": 2.21,
+        "dp": 1.3124,
         "regular": 168.39,
         "reg_d": -3.78,
         "reg_dp": -2.1955,
-        "pre": 170.3,
+        "pre": 170.6,
         "post": null,
         "prev_close": 172.17,
         "phase": "盤前"
