@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-03T04:52:40.064437+08:00",
-  "next_update_at": "2026-12-02T21:00:00Z",
+  "updated_at": "2026-12-03T05:58:30.164216+08:00",
+  "next_update_at": "2026-12-02T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,230 +19,230 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 476.45,
-        "d": 0.99,
-        "dp": 0.2082,
-        "regular": 476.45,
-        "reg_d": 0.99,
-        "reg_dp": 0.2082,
+        "c": 473.46,
+        "d": -3.08,
+        "dp": -0.6468,
+        "regular": 476.54,
+        "reg_d": 1.08,
+        "reg_dp": 0.2271,
         "pre": null,
-        "post": null,
+        "post": 473.46,
         "prev_close": 475.46,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-          "datetime": 1796162315,
+          "headline": "What Warren Buffett knew that Jensen Huang still doesn't",
+          "datetime": 1796248710,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html"
+          "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 152.89,
-        "d": -3.53,
-        "dp": -2.2567,
-        "regular": 152.89,
-        "reg_d": -3.53,
-        "reg_dp": -2.2567,
+        "c": 151.59,
+        "d": -0.13,
+        "dp": -0.0859,
+        "regular": 151.72,
+        "reg_d": -4.7,
+        "reg_dp": -3.0047,
         "pre": null,
-        "post": null,
+        "post": 151.59,
         "prev_close": 156.42,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia plays nice: A closer look at the Cerebras deal, Jensen Huang, & more",
-          "datetime": 1796162315,
+          "headline": "Jensen Huang gets his swagger back at Nvidia's GTC",
+          "datetime": 1796248710,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/nvidia-plays-nice-a-closer-look-at-the-cerebras-deal-jensen-huang--more-213346108.html"
+          "url": "https://finance.yahoo.com/video/jensen-huang-gets-his-swagger-back-at-nvidias-gtc-213647600.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 89.61,
-        "d": -0.97,
-        "dp": -1.0709,
-        "regular": 89.61,
-        "reg_d": -0.97,
-        "reg_dp": -1.0709,
+        "c": 87.95,
+        "d": -2.09,
+        "dp": -2.3212,
+        "regular": 90.04,
+        "reg_d": -0.54,
+        "reg_dp": -0.5962,
         "pre": null,
-        "post": null,
+        "post": 87.95,
         "prev_close": 90.58,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Okta Earnings Beat Estimates. The Stock Drops Anyway.",
-          "datetime": 1796162315,
+          "headline": "Every Homebuyer Signs With DocuSign—Now Profit Is Set to Jump 222%",
+          "datetime": 1796248710,
           "source": "Yahoo Finance",
-          "url": "https://www.barrons.com/articles/okta-earnings-stock-price-fbecfb27?siteid=yhoof2&yptr=yahoo"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/every-homebuyer-signs-docusign-now-201312155.html"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 372.79,
-        "d": -5.54,
-        "dp": -1.463,
-        "regular": 372.79,
-        "reg_d": -5.53,
-        "reg_dp": -1.463,
+        "c": 370.26,
+        "d": -0.35,
+        "dp": -0.0944,
+        "regular": 370.61,
+        "reg_d": -7.71,
+        "reg_dp": -2.038,
         "pre": null,
-        "post": null,
+        "post": 370.26,
         "prev_close": 378.32,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-          "datetime": 1796162315,
+          "headline": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+          "datetime": 1796248710,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html"
+          "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 154.5,
-        "d": 0.83,
-        "dp": 0.5401,
-        "regular": 154.5,
-        "reg_d": 0.83,
-        "reg_dp": 0.5401,
+        "c": 153.0,
+        "d": -0.92,
+        "dp": -0.5977,
+        "regular": 153.92,
+        "reg_d": 0.25,
+        "reg_dp": 0.1627,
         "pre": null,
-        "post": null,
+        "post": 153.0,
         "prev_close": 153.67,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Marvell stock tumbles as Q3 results narrowly top estimates",
-          "datetime": 1796162315,
+          "headline": "Warren Buffett dies at 96: What the greatest investor taught us",
+          "datetime": 1796248710,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html"
+          "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 727.99,
-        "d": -3.59,
-        "dp": -0.4907,
-        "regular": 727.99,
-        "reg_d": -3.59,
-        "reg_dp": -0.4907,
+        "c": 717.1,
+        "d": -2.41,
+        "dp": -0.335,
+        "regular": 719.51,
+        "reg_d": -12.07,
+        "reg_dp": -1.6499,
         "pre": null,
-        "post": null,
+        "post": 717.1,
         "prev_close": 731.58,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-          "datetime": 1796162315,
+          "headline": "What Warren Buffett knew that Jensen Huang still doesn't",
+          "datetime": 1796248710,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html"
+          "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 91.03,
-        "d": -2.85,
-        "dp": -3.0308,
-        "regular": 91.03,
-        "reg_d": -2.84,
-        "reg_dp": -3.0308,
+        "c": 89.03,
+        "d": -1.04,
+        "dp": -1.1547,
+        "regular": 90.07,
+        "reg_d": -3.8,
+        "reg_dp": -4.0482,
         "pre": null,
-        "post": null,
+        "post": 89.03,
         "prev_close": 93.87,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-          "datetime": 1796162315,
+          "headline": "SK Hynix Staff Earned About $170,000 Each in Q3 Bonuses Paid With Treasury Shares. What About Its Buyback?",
+          "datetime": 1796248710,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html"
+          "url": "https://www.tikr.com/blog/sk-hynix-staff-earned-about-170000-each-in-q3-bonuses-paid-with-treasury-shares-what-about-its-buyback?ref=yahoofinance&tlnk=yf-261202-x3c7xqc6"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 139.97,
-        "d": 2.48,
-        "dp": 1.8,
-        "regular": 139.97,
-        "reg_d": 2.47,
-        "reg_dp": 1.8,
+        "c": 139.03,
+        "d": -0.84,
+        "dp": -0.6006,
+        "regular": 139.87,
+        "reg_d": 2.37,
+        "reg_dp": 1.7236,
         "pre": null,
-        "post": null,
+        "post": 139.03,
         "prev_close": 137.5,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
-          "datetime": 1796162315,
+          "headline": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
+          "datetime": 1796248710,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html"
+          "url": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.38,
-        "d": 0.07,
-        "dp": 1.5081,
-        "regular": 4.38,
-        "reg_d": 0.07,
-        "reg_dp": 1.5081,
+        "c": 4.35,
+        "d": -0.01,
+        "dp": -0.2294,
+        "regular": 4.36,
+        "reg_d": 0.05,
+        "reg_dp": 1.1601,
         "pre": null,
-        "post": null,
+        "post": 4.35,
         "prev_close": 4.31,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Red Cat Had a Nasty November, but It’s Up 10% Today. Is $2.50 the ‘Permanent Floor’ for RCAT Stock?",
-          "datetime": 1796162315,
+          "headline": "AeroVironment Just Gained 15% in a Week. Is $100 the ‘Final Floor’ for AVAV Stock?",
+          "datetime": 1796248710,
           "source": "Yahoo Finance",
-          "url": "https://247wallst.com/investing/2026/12/01/red-cat-had-a-nasty-november-but-its-up-10-today-is-2-50-the-permanent-floor-for-rcat-stock/"
+          "url": "https://247wallst.com/investing/2026/12/02/aerovironment-just-gained-15-in-a-week-is-100-the-final-floor-for-avav-stock/"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 183.82,
-        "d": 3.27,
-        "dp": 1.8111,
-        "regular": 183.82,
-        "reg_d": 3.27,
-        "reg_dp": 1.8111,
+        "c": 182.77,
+        "d": -1.07,
+        "dp": -0.582,
+        "regular": 183.84,
+        "reg_d": 3.29,
+        "reg_dp": 1.8222,
         "pre": null,
-        "post": null,
+        "post": 182.77,
         "prev_close": 180.55,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Palantir bears are winning in 2026. One Wall Street analyst isn't buying it",
-          "datetime": 1796162315,
+          "headline": "Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
+          "datetime": 1796248710,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/palantir-bears-are-winning-in-2026-one-wall-street-analyst-isnt-buying-it-100620155.html"
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/02/datadog-vs-palantir-technologies-which-tech-stock-is-a-better-buy-for-2027/"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-02",
+    "morning": "2026-12-03",
     "evening": "2026-12-02"
   }
 }
