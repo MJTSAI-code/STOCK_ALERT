@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-04T05:24:20.920436+08:00",
-  "next_update_at": "2026-12-03T22:00:00Z",
+  "updated_at": "2026-12-04T05:58:35.005047+08:00",
+  "next_update_at": "2026-12-03T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,21 +19,21 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 467.5,
-        "d": 0.39,
-        "dp": 0.0835,
+        "c": 467.29,
+        "d": 0.18,
+        "dp": 0.0384,
         "regular": 467.11,
         "reg_d": -9.43,
         "reg_dp": -1.9788,
         "pre": null,
-        "post": 467.5,
+        "post": 467.29,
         "prev_close": 476.54,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-          "datetime": 1796333060,
+          "datetime": 1796335115,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
         }
@@ -42,44 +42,44 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 150.8,
-        "d": 0.23,
-        "dp": 0.1528,
+        "c": 150.43,
+        "d": -0.14,
+        "dp": -0.093,
         "regular": 150.57,
         "reg_d": -1.15,
         "reg_dp": -0.758,
         "pre": null,
-        "post": 150.8,
+        "post": 150.43,
         "prev_close": 151.72,
         "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-          "datetime": 1796333060,
+          "headline": "What to make of Jensen Huang's admission on Chinese smuggling",
+          "datetime": 1796335115,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html"
+          "url": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 87.7,
-        "d": -0.05,
-        "dp": -0.057,
+        "c": 87.83,
+        "d": 0.08,
+        "dp": 0.0946,
         "regular": 87.75,
         "reg_d": -2.29,
         "reg_dp": -2.5433,
         "pre": null,
-        "post": 87.7,
+        "post": 87.83,
         "prev_close": 90.04,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "ServiceNow Sinks 5% as Salesforce’s Weak Forecast Hits Software: Baird Says It “Will Reignite Growth Fears”",
-          "datetime": 1796333060,
+          "datetime": 1796335115,
           "source": "Yahoo Finance",
           "url": "https://www.tikr.com/blog/servicenow-sinks-5-as-salesforces-weak-forecast-hits-software-baird-says-it-will-reignite-growth-fears?ref=yahoofinance&tlnk=yf-261203-xjr84f47"
         }
@@ -88,21 +88,21 @@
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 377.09,
-        "d": 1.04,
-        "dp": 0.2771,
+        "c": 376.05,
+        "d": -0.0,
+        "dp": -0.0001,
         "regular": 376.05,
         "reg_d": 5.44,
         "reg_dp": 1.4679,
         "pre": null,
-        "post": 377.09,
+        "post": 376.05,
         "prev_close": 370.61,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
-          "datetime": 1796333060,
+          "datetime": 1796335115,
           "source": "Yahoo Finance",
           "url": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/"
         }
@@ -111,67 +111,67 @@
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 161.98,
-        "d": 0.53,
-        "dp": 0.3287,
+        "c": 162.3,
+        "d": 0.85,
+        "dp": 0.5265,
         "regular": 161.45,
         "reg_d": 7.53,
         "reg_dp": 4.8922,
         "pre": null,
-        "post": 161.98,
+        "post": 162.3,
         "prev_close": 153.92,
         "phase": "盤後"
       },
       "news": [
         {
-          "headline": "The Biggest AI Opportunity of 2027 Might Not Be Where You Think",
-          "datetime": 1796333060,
+          "headline": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
+          "datetime": 1796335115,
           "source": "Yahoo Finance",
-          "url": "https://247wallst.com/investing/2026/12/03/the-biggest-ai-opportunity-of-2027-might-not-be-where-you-think/"
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 768.05,
-        "d": 6.95,
-        "dp": 0.9129,
+        "c": 765.71,
+        "d": 4.61,
+        "dp": 0.6052,
         "regular": 761.1,
         "reg_d": 41.59,
         "reg_dp": 5.7803,
         "pre": null,
-        "post": 768.05,
+        "post": 765.71,
         "prev_close": 719.51,
         "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Wall Street ends mixed after US senators grill Nvidia CEO",
-          "datetime": 1796333060,
+          "headline": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+          "datetime": 1796335115,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
+          "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 104.64,
-        "d": 3.52,
-        "dp": 3.4852,
+        "c": 105.43,
+        "d": 4.31,
+        "dp": 4.2656,
         "regular": 101.12,
         "reg_d": 11.05,
         "reg_dp": 12.2682,
         "pre": null,
-        "post": 104.64,
+        "post": 105.43,
         "prev_close": 90.07,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-          "datetime": 1796333060,
+          "datetime": 1796335115,
           "source": "Yahoo Finance",
           "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/"
         }
@@ -180,44 +180,44 @@
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 139.06,
-        "d": 0.32,
-        "dp": 0.2332,
+        "c": 138.9,
+        "d": 0.16,
+        "dp": 0.1153,
         "regular": 138.74,
         "reg_d": -1.13,
         "reg_dp": -0.8079,
         "pre": null,
-        "post": 139.06,
+        "post": 138.9,
         "prev_close": 139.87,
         "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Tesla and SpaceX could merge by Christmas: Report",
-          "datetime": 1796333060,
+          "headline": "Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’",
+          "datetime": 1796335115,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html"
+          "url": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.48,
-        "d": 0.03,
-        "dp": 0.6742,
+        "c": 4.47,
+        "d": 0.02,
+        "dp": 0.4539,
         "regular": 4.45,
         "reg_d": 0.09,
         "reg_dp": 2.0642,
         "pre": null,
-        "post": 4.48,
+        "post": 4.47,
         "prev_close": 4.36,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-          "datetime": 1796333060,
+          "datetime": 1796335115,
           "source": "Yahoo Finance",
           "url": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/"
         }
@@ -226,21 +226,21 @@
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 182.77,
-        "d": 1.0,
-        "dp": 0.5475,
+        "c": 181.71,
+        "d": -0.06,
+        "dp": -0.033,
         "regular": 181.77,
         "reg_d": -2.07,
         "reg_dp": -1.126,
         "pre": null,
-        "post": 182.77,
+        "post": 181.71,
         "prev_close": 183.84,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
-          "datetime": 1796333060,
+          "datetime": 1796335115,
           "source": "Yahoo Finance",
           "url": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo"
         }
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-03",
+    "morning": "2026-12-04",
     "evening": "2026-12-03"
   }
 }
