@@ -1,6 +1,6 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-04T22:12:33.040702+08:00",
+  "updated_at": "2026-12-04T22:22:31.167392+08:00",
   "next_update_at": "2026-12-04T15:00:00Z",
   "stocks": [
     "MSFT",
@@ -19,13 +19,13 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 457.6,
-        "d": -9.51,
-        "dp": -2.0359,
+        "c": 457.15,
+        "d": -9.96,
+        "dp": -2.1323,
         "regular": 467.11,
         "reg_d": -9.43,
         "reg_dp": -1.9788,
-        "pre": 457.6,
+        "pre": 457.15,
         "post": null,
         "prev_close": 476.54,
         "phase": "盤前"
@@ -42,13 +42,13 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 139.95,
-        "d": -10.62,
-        "dp": -7.0532,
+        "c": 139.35,
+        "d": -11.22,
+        "dp": -7.4517,
         "regular": 150.57,
         "reg_d": -1.15,
         "reg_dp": -0.758,
-        "pre": 139.95,
+        "pre": 139.35,
         "post": null,
         "prev_close": 151.72,
         "phase": "盤前"
@@ -65,13 +65,13 @@
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 88.41,
-        "d": 0.67,
-        "dp": 0.7605,
+        "c": 87.94,
+        "d": 0.2,
+        "dp": 0.228,
         "regular": 87.75,
         "reg_d": -2.29,
         "reg_dp": -2.5433,
-        "pre": 88.41,
+        "pre": 87.94,
         "post": null,
         "prev_close": 90.04,
         "phase": "盤前"
@@ -88,13 +88,13 @@
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 360.62,
-        "d": -15.12,
-        "dp": -4.0241,
+        "c": 358.64,
+        "d": -17.1,
+        "dp": -4.5523,
         "regular": 376.05,
         "reg_d": 5.44,
         "reg_dp": 1.4679,
-        "pre": 360.62,
+        "pre": 358.64,
         "post": null,
         "prev_close": 370.61,
         "phase": "盤前"
@@ -111,13 +111,13 @@
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 151.76,
-        "d": -9.69,
-        "dp": -6.0026,
+        "c": 150.5,
+        "d": -10.95,
+        "dp": -6.7823,
         "regular": 161.45,
         "reg_d": 7.53,
         "reg_dp": 4.8922,
-        "pre": 151.76,
+        "pre": 150.5,
         "post": null,
         "prev_close": 153.92,
         "phase": "盤前"
@@ -134,13 +134,13 @@
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 723.36,
-        "d": -37.74,
-        "dp": -4.9587,
+        "c": 720.48,
+        "d": -40.62,
+        "dp": -5.337,
         "regular": 761.1,
         "reg_d": 41.59,
         "reg_dp": 5.7803,
-        "pre": 723.36,
+        "pre": 720.48,
         "post": null,
         "prev_close": 719.51,
         "phase": "盤前"
@@ -157,13 +157,13 @@
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 96.76,
-        "d": -4.36,
-        "dp": -4.3117,
+        "c": 96.19,
+        "d": -4.93,
+        "dp": -4.8801,
         "regular": 101.12,
         "reg_d": 11.05,
         "reg_dp": 12.2682,
-        "pre": 96.76,
+        "pre": 96.19,
         "post": null,
         "prev_close": 90.07,
         "phase": "盤前"
@@ -180,13 +180,13 @@
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 135.9,
-        "d": -2.84,
-        "dp": -2.047,
+        "c": 135.62,
+        "d": -3.12,
+        "dp": -2.2488,
         "regular": 138.74,
         "reg_d": -1.13,
         "reg_dp": -0.8079,
-        "pre": 135.9,
+        "pre": 135.62,
         "post": null,
         "prev_close": 139.87,
         "phase": "盤前"
@@ -203,13 +203,13 @@
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.34,
-        "d": -0.11,
-        "dp": -2.4629,
+        "c": 4.35,
+        "d": -0.1,
+        "dp": -2.2472,
         "regular": 4.45,
         "reg_d": 0.09,
         "reg_dp": 2.0642,
-        "pre": 4.34,
+        "pre": 4.35,
         "post": null,
         "prev_close": 4.36,
         "phase": "盤前"
@@ -226,13 +226,13 @@
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 178.61,
-        "d": -3.16,
-        "dp": -1.7385,
+        "c": 178.64,
+        "d": -3.13,
+        "dp": -1.722,
         "regular": 181.77,
         "reg_d": -2.07,
         "reg_dp": -1.126,
-        "pre": 178.61,
+        "pre": 178.64,
         "post": null,
         "prev_close": 183.84,
         "phase": "盤前"
