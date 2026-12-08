@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-09T06:17:42.034358+08:00",
-  "next_update_at": "2026-12-08T23:00:00Z",
+  "updated_at": "2026-12-09T07:55:49.770414+08:00",
+  "next_update_at": "2026-12-09T00:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,44 +19,44 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 471.25,
-        "d": -5.63,
-        "dp": -1.1798,
+        "c": 470.4,
+        "d": -6.48,
+        "dp": -1.3588,
         "regular": 476.88,
         "reg_d": 18.31,
         "reg_dp": 3.9928,
         "pre": null,
-        "post": 471.25,
+        "post": 470.4,
         "prev_close": 458.57,
         "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Chance of an AI accident 'is growing,' Microsoft president explains",
-          "datetime": 1796768262,
+          "headline": "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
+          "datetime": 1796774149,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/chance-of-an-ai-accident-is-growing-microsoft-president-explains-214550924.html"
+          "url": "https://finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 130.57,
-        "d": 0.71,
-        "dp": 0.5467,
+        "c": 129.59,
+        "d": -0.27,
+        "dp": -0.2079,
         "regular": 129.86,
         "reg_d": -1.01,
         "reg_dp": -0.7718,
         "pre": null,
-        "post": 130.57,
+        "post": 129.59,
         "prev_close": 130.87,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-          "datetime": 1796768262,
+          "datetime": 1796774149,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html"
         }
@@ -65,21 +65,21 @@
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 85.88,
-        "d": -0.29,
-        "dp": -0.3365,
+        "c": 85.4,
+        "d": -0.77,
+        "dp": -0.8936,
         "regular": 86.17,
         "reg_d": 2.68,
         "reg_dp": 3.21,
         "pre": null,
-        "post": 85.88,
+        "post": 85.4,
         "prev_close": 83.49,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "5 Stocks Jim Cramer Couldn’t Stop Talking About This Year",
-          "datetime": 1796768262,
+          "datetime": 1796774149,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-couldn-183951768.html"
         }
@@ -88,44 +88,44 @@
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 338.65,
-        "d": 1.01,
-        "dp": 0.2991,
+        "c": 336.2,
+        "d": -1.44,
+        "dp": -0.4265,
         "regular": 337.64,
         "reg_d": -3.16,
         "reg_dp": -0.9272,
         "pre": null,
-        "post": 338.65,
+        "post": 336.2,
         "prev_close": 340.8,
         "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia Stock Is “Not Coming Back,” Warns Dan Nathan. Gene Munster Sees 80% Growth. Who’s Right?",
-          "datetime": 1796768262,
+          "headline": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow",
+          "datetime": 1796774149,
           "source": "Yahoo Finance",
-          "url": "https://www.tikr.com/blog/nvidia-stock-is-not-coming-back-warns-dan-nathan-gene-munster-sees-80-growth-whos-right?ref=yahoofinance&tlnk=yf-261208-9pg6p2gc"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-232418222.html"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 146.68,
-        "d": -0.11,
-        "dp": -0.0771,
+        "c": 145.0,
+        "d": -1.79,
+        "dp": -1.2194,
         "regular": 146.79,
         "reg_d": 0.08,
         "reg_dp": 0.0545,
         "pre": null,
-        "post": 146.68,
+        "post": 145.0,
         "prev_close": 146.71,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
-          "datetime": 1796768262,
+          "datetime": 1796774149,
           "source": "Yahoo Finance",
           "url": "https://www.fool.com/coverage/better-buy/2026/12/08/broadcom-vs-marvell-technology-which-stock-is-a-better-buy-for-2027/"
         }
@@ -134,21 +134,21 @@
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 668.4,
-        "d": 3.25,
-        "dp": 0.4882,
+        "c": 656.95,
+        "d": -8.2,
+        "dp": -1.2325,
         "regular": 665.15,
         "reg_d": -12.97,
         "reg_dp": -1.9126,
         "pre": null,
-        "post": 668.4,
+        "post": 656.95,
         "prev_close": 678.12,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "The next big trade may have nothing to do with AI",
-          "datetime": 1796768262,
+          "datetime": 1796774149,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html"
         }
@@ -157,21 +157,21 @@
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 89.5,
-        "d": -0.1,
-        "dp": -0.1117,
+        "c": 87.82,
+        "d": -1.78,
+        "dp": -1.9852,
         "regular": 89.6,
         "reg_d": -1.23,
         "reg_dp": -1.3542,
         "pre": null,
-        "post": 89.5,
+        "post": 87.82,
         "prev_close": 90.83,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "The next big trade may have nothing to do with AI",
-          "datetime": 1796768262,
+          "datetime": 1796774149,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html"
         }
@@ -180,21 +180,21 @@
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 134.27,
-        "d": -0.85,
-        "dp": -0.6313,
+        "c": 133.32,
+        "d": -1.8,
+        "dp": -1.3358,
         "regular": 135.12,
         "reg_d": 6.93,
         "reg_dp": 5.4017,
         "pre": null,
-        "post": 134.27,
+        "post": 133.32,
         "prev_close": 128.2,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Why Tesla was so hard to value in the SpaceX merger talks",
-          "datetime": 1796768262,
+          "datetime": 1796774149,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/technology/article/why-tesla-was-so-hard-to-value-in-the-spacex-merger-talks-195819140.html"
         }
@@ -203,21 +203,21 @@
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.02,
-        "d": 0.07,
-        "dp": 1.7646,
+        "c": 3.94,
+        "d": -0.01,
+        "dp": -0.2405,
         "regular": 3.95,
         "reg_d": -0.12,
         "reg_dp": -2.9484,
         "pre": null,
-        "post": 4.02,
+        "post": 3.94,
         "prev_close": 4.07,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won’t Pursue “Growth for Its Own Sake”",
-          "datetime": 1796768262,
+          "datetime": 1796774149,
           "source": "Yahoo Finance",
           "url": "https://www.tikr.com/blog/ondas-lost-18-in-a-month-despite-record-revenue-now-its-ceo-wont-pursue-growth-for-its-own-sake?ref=yahoofinance&tlnk=yf-261205-2jc9c4cc"
         }
@@ -226,23 +226,23 @@
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 184.07,
-        "d": -0.35,
-        "dp": -0.1906,
+        "c": 182.5,
+        "d": -1.92,
+        "dp": -1.0411,
         "regular": 184.42,
         "reg_d": 6.86,
         "reg_dp": 3.8635,
         "pre": null,
-        "post": 184.07,
+        "post": 182.5,
         "prev_close": 177.56,
         "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline",
-          "datetime": 1796768262,
+          "headline": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+          "datetime": 1796774149,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html"
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo"
         }
       ]
     },
