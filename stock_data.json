@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-10T04:52:34.422125+08:00",
-  "next_update_at": "2026-12-09T21:00:00Z",
+  "updated_at": "2026-12-10T05:58:32.274517+08:00",
+  "next_update_at": "2026-12-09T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,230 +19,230 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 457.17,
-        "d": -19.71,
-        "dp": -4.1331,
-        "regular": 457.17,
-        "reg_d": -19.71,
-        "reg_dp": -4.1331,
+        "c": 457.61,
+        "d": -0.28,
+        "dp": -0.0612,
+        "regular": 457.89,
+        "reg_d": -18.99,
+        "reg_dp": -3.9821,
         "pre": null,
-        "post": null,
+        "post": 457.61,
         "prev_close": 476.88,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
-          "datetime": 1796774149,
+          "headline": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+          "datetime": 1796853512,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html"
+          "url": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 130.74,
-        "d": 0.88,
-        "dp": 0.6777,
-        "regular": 130.74,
-        "reg_d": 0.88,
-        "reg_dp": 0.6777,
+        "c": 133.96,
+        "d": 1.14,
+        "dp": 0.8583,
+        "regular": 132.82,
+        "reg_d": 2.96,
+        "reg_dp": 2.2794,
         "pre": null,
-        "post": null,
+        "post": 133.96,
         "prev_close": 129.86,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-          "datetime": 1796774149,
+          "headline": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to CEO Jensen Huang and Megaspeed",
+          "datetime": 1796853512,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html"
+          "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-ceo-jensen-huang-and-megaspeed-215706620.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 83.88,
-        "d": -2.29,
-        "dp": -2.6575,
-        "regular": 83.88,
-        "reg_d": -2.29,
-        "reg_dp": -2.6575,
+        "c": 84.27,
+        "d": 0.29,
+        "dp": 0.3471,
+        "regular": 83.98,
+        "reg_d": -2.19,
+        "reg_dp": -2.5415,
         "pre": null,
-        "post": null,
+        "post": 84.27,
         "prev_close": 86.17,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "5 Stocks Jim Cramer Couldn’t Stop Talking About This Year",
-          "datetime": 1796774149,
+          "headline": "3 Software Stocks to Watch After the Government Payment Cyberattack",
+          "datetime": 1796853512,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-couldn-183951768.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-software-stocks-watch-government-014016178.html"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 338.56,
-        "d": 0.92,
-        "dp": 0.2736,
-        "regular": 338.56,
-        "reg_d": 0.92,
-        "reg_dp": 0.2736,
+        "c": 341.5,
+        "d": 0.07,
+        "dp": 0.0205,
+        "regular": 341.43,
+        "reg_d": 3.79,
+        "reg_dp": 1.1225,
         "pre": null,
-        "post": null,
+        "post": 341.5,
         "prev_close": 337.64,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow",
-          "datetime": 1796774149,
+          "headline": "How Nvidia's chips move across the world",
+          "datetime": 1796853512,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-232418222.html"
+          "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 150.5,
-        "d": 3.71,
-        "dp": 2.5274,
-        "regular": 150.5,
-        "reg_d": 3.71,
-        "reg_dp": 2.5274,
+        "c": 155.44,
+        "d": 1.56,
+        "dp": 1.0141,
+        "regular": 153.88,
+        "reg_d": 7.09,
+        "reg_dp": 4.83,
         "pre": null,
-        "post": null,
+        "post": 155.44,
         "prev_close": 146.79,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
-          "datetime": 1796774149,
+          "headline": "Adobe stock sinks as 2027 revenue forecast disappoints",
+          "datetime": 1796853512,
           "source": "Yahoo Finance",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/08/broadcom-vs-marvell-technology-which-stock-is-a-better-buy-for-2027/"
+          "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 720.92,
-        "d": 55.87,
-        "dp": 8.4009,
-        "regular": 720.92,
-        "reg_d": 55.87,
-        "reg_dp": 8.4009,
+        "c": 732.67,
+        "d": -6.41,
+        "dp": -0.8678,
+        "regular": 739.08,
+        "reg_d": 74.03,
+        "reg_dp": 11.1307,
         "pre": null,
-        "post": null,
+        "post": 732.67,
         "prev_close": 665.05,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "The next big trade may have nothing to do with AI",
-          "datetime": 1796774149,
+          "headline": "Micron stock surges as lockup for stock repurchases expires",
+          "datetime": 1796853512,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html"
+          "url": "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 91.19,
-        "d": 1.59,
-        "dp": 1.7746,
-        "regular": 91.19,
-        "reg_d": 1.59,
-        "reg_dp": 1.7746,
+        "c": 93.7,
+        "d": 0.28,
+        "dp": 0.2979,
+        "regular": 93.42,
+        "reg_d": 3.82,
+        "reg_dp": 4.2634,
         "pre": null,
-        "post": null,
+        "post": 93.7,
         "prev_close": 89.6,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "The next big trade may have nothing to do with AI",
-          "datetime": 1796774149,
+          "headline": "Sandisk Sees Data Center at “Probably 60% of the Market” Within Two Years. Phones Matter Less and Less",
+          "datetime": 1796853512,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html"
+          "url": "https://www.tikr.com/blog/sandisk-sees-data-center-at-probably-60-of-the-market-within-two-years-phones-matter-less-and-less?ref=yahoofinance&tlnk=yf-261209-3xpxf65m"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 137.28,
-        "d": 2.15,
-        "dp": 1.5948,
-        "regular": 137.28,
-        "reg_d": 2.16,
-        "reg_dp": 1.5948,
+        "c": 138.11,
+        "d": 0.13,
+        "dp": 0.0942,
+        "regular": 137.98,
+        "reg_d": 2.85,
+        "reg_dp": 2.1129,
         "pre": null,
-        "post": null,
+        "post": 138.11,
         "prev_close": 135.12,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Why Tesla was so hard to value in the SpaceX merger talks",
-          "datetime": 1796774149,
+          "headline": "SpaceX says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile",
+          "datetime": 1796853512,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/why-tesla-was-so-hard-to-value-in-the-spacex-merger-talks-195819140.html"
+          "url": "https://finance.yahoo.com/markets/article/spacex-says-att-verizon-and-t-mobile-are-freaked-out-by-starlink-mobile-104321167.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.05,
-        "d": 0.1,
-        "dp": 2.6582,
-        "regular": 4.05,
-        "reg_d": 0.1,
-        "reg_dp": 2.6582,
+        "c": 4.14,
+        "d": 0.02,
+        "dp": 0.4927,
+        "regular": 4.12,
+        "reg_d": 0.17,
+        "reg_dp": 4.3038,
         "pre": null,
-        "post": null,
+        "post": 4.14,
         "prev_close": 3.95,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won’t Pursue “Growth for Its Own Sake”",
-          "datetime": 1796774149,
+          "headline": "A 60-Year-Old Who Bought 1,000 AeroVironment Shares at $63 Just Watched It Soar 30% on a Record $2 Billion Backlog. Here’s How Much His Gain Has Grown",
+          "datetime": 1796853512,
           "source": "Yahoo Finance",
-          "url": "https://www.tikr.com/blog/ondas-lost-18-in-a-month-despite-record-revenue-now-its-ceo-wont-pursue-growth-for-its-own-sake?ref=yahoofinance&tlnk=yf-261205-2jc9c4cc"
+          "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-aerovironment-shares-at-63-just-watched-it-soar-30-on-a-record-2-billion-backlog-heres-how-much-his-gain-has-grown/"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 188.5,
-        "d": 4.07,
-        "dp": 2.2096,
-        "regular": 188.5,
-        "reg_d": 4.08,
-        "reg_dp": 2.2096,
+        "c": 188.1,
+        "d": -0.31,
+        "dp": -0.1645,
+        "regular": 188.41,
+        "reg_d": 3.99,
+        "reg_dp": 2.1635,
         "pre": null,
-        "post": null,
+        "post": 188.1,
         "prev_close": 184.42,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-          "datetime": 1796774149,
+          "headline": "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows",
+          "datetime": 1796853512,
           "source": "Yahoo Finance",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo"
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-09",
+    "morning": "2026-12-10",
     "evening": "2026-12-09"
   }
 }
