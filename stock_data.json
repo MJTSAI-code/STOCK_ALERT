@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-11T04:52:33.326528+08:00",
-  "next_update_at": "2026-12-10T21:00:00Z",
+  "updated_at": "2026-12-11T05:58:37.505621+08:00",
+  "next_update_at": "2026-12-10T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,230 +19,230 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 442.01,
-        "d": -15.88,
-        "dp": -3.467,
-        "regular": 442.01,
-        "reg_d": -15.88,
-        "reg_dp": -3.467,
+        "c": 441.5,
+        "d": -0.1,
+        "dp": -0.0226,
+        "regular": 441.6,
+        "reg_d": -16.29,
+        "reg_dp": -3.5576,
         "pre": null,
-        "post": null,
+        "post": 441.5,
         "prev_close": 457.89,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
-          "datetime": 1796853512,
+          "headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+          "datetime": 1796939917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html"
+          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 126.34,
-        "d": -6.48,
-        "dp": -4.8788,
-        "regular": 126.34,
-        "reg_d": -6.48,
-        "reg_dp": -4.8788,
+        "c": 125.62,
+        "d": 0.05,
+        "dp": 0.0398,
+        "regular": 125.57,
+        "reg_d": -7.25,
+        "reg_dp": -5.4585,
         "pre": null,
-        "post": null,
+        "post": 125.62,
         "prev_close": 132.82,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to CEO Jensen Huang and Megaspeed",
-          "datetime": 1796853512,
+          "headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+          "datetime": 1796939917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-ceo-jensen-huang-and-megaspeed-215706620.html"
+          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 79.95,
-        "d": -4.03,
-        "dp": -4.7988,
+        "c": 79.94,
+        "d": -0.01,
+        "dp": -0.0159,
         "regular": 79.95,
         "reg_d": -4.03,
         "reg_dp": -4.7988,
         "pre": null,
-        "post": null,
+        "post": 79.94,
         "prev_close": 83.98,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "3 Software Stocks to Watch After the Government Payment Cyberattack",
-          "datetime": 1796853512,
+          "headline": "Salesforce vs ServiceNow valuation: which stock offers better value now",
+          "datetime": 1796939917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-software-stocks-watch-government-014016178.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-vs-servicenow-valuation-stock-205527195.html"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 326.15,
-        "d": -14.21,
-        "dp": -4.1763,
-        "regular": 326.15,
-        "reg_d": -14.22,
-        "reg_dp": -4.1763,
+        "c": 323.54,
+        "d": -0.72,
+        "dp": -0.222,
+        "regular": 324.26,
+        "reg_d": -16.11,
+        "reg_dp": -4.7331,
         "pre": null,
-        "post": null,
+        "post": 323.54,
         "prev_close": 340.37,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "How Nvidia's chips move across the world",
-          "datetime": 1796853512,
+          "headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+          "datetime": 1796939917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html"
+          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 146.66,
-        "d": -7.23,
-        "dp": -4.6952,
-        "regular": 146.66,
-        "reg_d": -7.22,
-        "reg_dp": -4.6952,
+        "c": 144.33,
+        "d": -0.84,
+        "dp": -0.5767,
+        "regular": 145.17,
+        "reg_d": -8.71,
+        "reg_dp": -5.6603,
         "pre": null,
-        "post": null,
+        "post": 144.33,
         "prev_close": 153.88,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Adobe stock sinks as 2027 revenue forecast disappoints",
-          "datetime": 1796853512,
+          "headline": "Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing",
+          "datetime": 1796939917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html"
+          "url": "https://www.tikr.com/blog/marvell-sinks-6-on-nvidias-neocloud-warning-ceo-says-demand-isnt-slowing?ref=yahoofinance&tlnk=yf-261210-j4hm4gf9"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 716.99,
-        "d": -22.09,
-        "dp": -2.9889,
-        "regular": 716.99,
-        "reg_d": -22.09,
-        "reg_dp": -2.9889,
+        "c": 707.99,
+        "d": -1.78,
+        "dp": -0.2508,
+        "regular": 709.77,
+        "reg_d": -29.31,
+        "reg_dp": -3.9657,
         "pre": null,
-        "post": null,
+        "post": 707.99,
         "prev_close": 739.08,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Micron stock surges as lockup for stock repurchases expires",
-          "datetime": 1796853512,
+          "headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+          "datetime": 1796939917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html"
+          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 86.2,
-        "d": -7.21,
-        "dp": -7.7232,
-        "regular": 86.2,
-        "reg_d": -7.22,
-        "reg_dp": -7.7232,
+        "c": 84.95,
+        "d": -0.48,
+        "dp": -0.5619,
+        "regular": 85.43,
+        "reg_d": -7.99,
+        "reg_dp": -8.5528,
         "pre": null,
-        "post": null,
+        "post": 84.95,
         "prev_close": 93.42,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Sandisk Sees Data Center at “Probably 60% of the Market” Within Two Years. Phones Matter Less and Less",
-          "datetime": 1796853512,
+          "headline": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
+          "datetime": 1796939917,
           "source": "Yahoo Finance",
-          "url": "https://www.tikr.com/blog/sandisk-sees-data-center-at-probably-60-of-the-market-within-two-years-phones-matter-less-and-less?ref=yahoofinance&tlnk=yf-261209-3xpxf65m"
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-market-digests-ai-financing-concerns-hawkish-fed-signals-211135027.html"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 139.19,
-        "d": 1.21,
-        "dp": 0.8733,
-        "regular": 139.19,
-        "reg_d": 1.21,
-        "reg_dp": 0.8733,
+        "c": 137.99,
+        "d": -1.23,
+        "dp": -0.8835,
+        "regular": 139.22,
+        "reg_d": 1.24,
+        "reg_dp": 0.8987,
         "pre": null,
-        "post": null,
+        "post": 137.99,
         "prev_close": 137.98,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "SpaceX says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile",
-          "datetime": 1796853512,
+          "headline": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+          "datetime": 1796939917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/spacex-says-att-verizon-and-t-mobile-are-freaked-out-by-starlink-mobile-104321167.html"
+          "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.12,
-        "d": -0.01,
-        "dp": -0.1214,
-        "regular": 4.12,
-        "reg_d": -0.0,
-        "reg_dp": -0.1214,
+        "c": 4.07,
+        "d": -0.04,
+        "dp": -0.9732,
+        "regular": 4.11,
+        "reg_d": -0.01,
+        "reg_dp": -0.2427,
         "pre": null,
-        "post": null,
+        "post": 4.07,
         "prev_close": 4.12,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "A 60-Year-Old Who Bought 1,000 AeroVironment Shares at $63 Just Watched It Soar 30% on a Record $2 Billion Backlog. Here’s How Much His Gain Has Grown",
-          "datetime": 1796853512,
+          "headline": "Clear Street’s $247 Target Says AeroVironment’s Selloff Went Too Far",
+          "datetime": 1796939917,
           "source": "Yahoo Finance",
-          "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-aerovironment-shares-at-63-just-watched-it-soar-30-on-a-record-2-billion-backlog-heres-how-much-his-gain-has-grown/"
+          "url": "https://www.tikr.com/blog/clear-streets-247-target-says-aerovironments-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261210-5ppr9627"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 181.48,
-        "d": -6.93,
-        "dp": -3.6782,
-        "regular": 181.48,
-        "reg_d": -6.93,
-        "reg_dp": -3.6781,
+        "c": 180.39,
+        "d": -0.48,
+        "dp": -0.2654,
+        "regular": 180.87,
+        "reg_d": -7.54,
+        "reg_dp": -4.0019,
         "pre": null,
-        "post": null,
+        "post": 180.39,
         "prev_close": 188.41,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows",
-          "datetime": 1796853512,
+          "headline": "Alex Karp: China’s government is ‘fascist masquerading as capitalists,’ but don’t underestimate it",
+          "datetime": 1796939917,
           "source": "Yahoo Finance",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo"
+          "url": "https://finance.yahoo.com/video/alex-karp-chinas-government-is-fascist-masquerading-as-capitalists-but-dont-underestimate-it-214740824.html"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-10",
+    "morning": "2026-12-11",
     "evening": "2026-12-10"
   }
 }
