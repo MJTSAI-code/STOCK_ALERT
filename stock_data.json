@@ -1,6 +1,6 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-10T17:58:07.121029+08:00",
+  "updated_at": "2026-12-10T17:58:43.109076+08:00",
   "next_update_at": "2026-12-10T10:30:00Z",
   "stocks": [
     "MSFT",
@@ -42,13 +42,13 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 132.8,
-        "d": -0.02,
-        "dp": -0.0151,
+        "c": 132.95,
+        "d": 0.13,
+        "dp": 0.0979,
         "regular": 132.82,
         "reg_d": 2.96,
         "reg_dp": 2.2794,
-        "pre": 132.8,
+        "pre": 132.95,
         "post": null,
         "prev_close": 129.86,
         "phase": "盤前"
@@ -134,13 +134,13 @@
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 719.92,
-        "d": -19.16,
-        "dp": -2.5924,
+        "c": 719.78,
+        "d": -19.3,
+        "dp": -2.6114,
         "regular": 739.08,
         "reg_d": 74.03,
         "reg_dp": 11.1307,
-        "pre": 719.92,
+        "pre": 719.78,
         "post": null,
         "prev_close": 665.05,
         "phase": "盤前"
@@ -157,13 +157,13 @@
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 90.36,
-        "d": -3.06,
-        "dp": -3.2755,
+        "c": 90.43,
+        "d": -2.99,
+        "dp": -3.2006,
         "regular": 93.42,
         "reg_d": 3.82,
         "reg_dp": 4.2634,
-        "pre": 90.36,
+        "pre": 90.43,
         "post": null,
         "prev_close": 89.6,
         "phase": "盤前"
@@ -180,13 +180,13 @@
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 138.71,
-        "d": 0.73,
-        "dp": 0.5291,
+        "c": 138.78,
+        "d": 0.8,
+        "dp": 0.5798,
         "regular": 137.98,
         "reg_d": 2.85,
         "reg_dp": 2.1129,
-        "pre": 138.71,
+        "pre": 138.78,
         "post": null,
         "prev_close": 135.12,
         "phase": "盤前"
