@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-12T04:52:28.078673+08:00",
-  "next_update_at": "2026-12-11T21:00:00Z",
+  "updated_at": "2026-12-12T05:58:36.778712+08:00",
+  "next_update_at": "2026-12-11T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,230 +19,230 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 440.39,
-        "d": -1.21,
-        "dp": -0.274,
-        "regular": 440.39,
-        "reg_d": -1.21,
-        "reg_dp": -0.274,
+        "c": 439.76,
+        "d": -0.15,
+        "dp": -0.0343,
+        "regular": 439.91,
+        "reg_d": -1.69,
+        "reg_dp": -0.3827,
         "pre": null,
-        "post": null,
+        "post": 439.76,
         "prev_close": 441.6,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "datetime": 1796939917,
+          "headline": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+          "datetime": 1797026316,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 127.88,
-        "d": 2.31,
-        "dp": 1.8378,
-        "regular": 127.88,
-        "reg_d": 2.31,
-        "reg_dp": 1.8378,
+        "c": 128.2,
+        "d": 0.67,
+        "dp": 0.5254,
+        "regular": 127.53,
+        "reg_d": 1.96,
+        "reg_dp": 1.5609,
         "pre": null,
-        "post": null,
+        "post": 128.2,
         "prev_close": 125.57,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "datetime": 1796939917,
+          "headline": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
+          "datetime": 1797026316,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          "url": "https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 75.87,
-        "d": -4.08,
-        "dp": -5.1032,
-        "regular": 75.87,
-        "reg_d": -4.08,
-        "reg_dp": -5.1032,
+        "c": 75.8,
+        "d": 0.25,
+        "dp": 0.3309,
+        "regular": 75.55,
+        "reg_d": -4.4,
+        "reg_dp": -5.5034,
         "pre": null,
-        "post": null,
+        "post": 75.8,
         "prev_close": 79.95,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Salesforce vs ServiceNow valuation: which stock offers better value now",
-          "datetime": 1796939917,
+          "headline": "ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
+          "datetime": 1797026316,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-vs-servicenow-valuation-stock-205527195.html"
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/11/servicenow-vs-okta-which-enterprise-software-stock-is-a-better-buy-for-2027/"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 330.38,
-        "d": 6.12,
-        "dp": 1.8874,
-        "regular": 330.38,
-        "reg_d": 6.12,
-        "reg_dp": 1.8874,
+        "c": 331.25,
+        "d": 0.28,
+        "dp": 0.0846,
+        "regular": 330.97,
+        "reg_d": 6.71,
+        "reg_dp": 2.0693,
         "pre": null,
-        "post": null,
+        "post": 331.25,
         "prev_close": 324.26,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "datetime": 1796939917,
+          "headline": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+          "datetime": 1797026316,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          "url": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 148.57,
-        "d": 3.4,
-        "dp": 2.3421,
-        "regular": 148.57,
-        "reg_d": 3.4,
-        "reg_dp": 2.3421,
+        "c": 149.0,
+        "d": 0.14,
+        "dp": 0.094,
+        "regular": 148.86,
+        "reg_d": 3.69,
+        "reg_dp": 2.5418,
         "pre": null,
-        "post": null,
+        "post": 149.0,
         "prev_close": 145.17,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing",
-          "datetime": 1796939917,
+          "headline": "Marvell Technology (MRVL) Tests Its AI Story On A Valuation That Still Looks Cheap",
+          "datetime": 1797026316,
           "source": "Yahoo Finance",
-          "url": "https://www.tikr.com/blog/marvell-sinks-6-on-nvidias-neocloud-warning-ceo-says-demand-isnt-slowing?ref=yahoofinance&tlnk=yf-261210-j4hm4gf9"
+          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-tests-ai-211357128.html"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 755.17,
-        "d": 45.4,
-        "dp": 6.3964,
-        "regular": 755.17,
-        "reg_d": 45.4,
-        "reg_dp": 6.3964,
+        "c": 759.87,
+        "d": 3.12,
+        "dp": 0.4127,
+        "regular": 756.75,
+        "reg_d": 46.98,
+        "reg_dp": 6.619,
         "pre": null,
-        "post": null,
+        "post": 759.87,
         "prev_close": 709.77,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "datetime": 1796939917,
+          "headline": "Investors seek balm in tech earnings after bruising week",
+          "datetime": 1797026316,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-seek-balm-tech-earnings-101012779.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 85.92,
-        "d": 0.48,
-        "dp": 0.5617,
-        "regular": 85.92,
-        "reg_d": 0.48,
-        "reg_dp": 0.5617,
+        "c": 85.96,
+        "d": 0.37,
+        "dp": 0.4323,
+        "regular": 85.59,
+        "reg_d": 0.15,
+        "reg_dp": 0.1756,
         "pre": null,
-        "post": null,
+        "post": 85.96,
         "prev_close": 85.44,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
-          "datetime": 1796939917,
+          "headline": "Time to Buy the Dip in SanDisk (SNDK)? 5 Reasons to Believe So",
+          "datetime": 1797026316,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-market-digests-ai-financing-concerns-hawkish-fed-signals-211135027.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/time-buy-dip-sandisk-sndk-212600181.html"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 141.84,
-        "d": 2.62,
-        "dp": 1.8819,
-        "regular": 141.84,
-        "reg_d": 2.62,
-        "reg_dp": 1.8819,
+        "c": 143.78,
+        "d": -0.98,
+        "dp": -0.677,
+        "regular": 144.76,
+        "reg_d": 5.54,
+        "reg_dp": 3.9793,
         "pre": null,
-        "post": null,
+        "post": 143.78,
         "prev_close": 139.22,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
-          "datetime": 1796939917,
+          "headline": "Broadcom's mystery AI chip customer could be SpaceX, analysts say",
+          "datetime": 1797026316,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html"
+          "url": "https://finance.yahoo.com/technology/article/broadcoms-mystery-ai-chip-customer-could-be-spacex-analysts-say-134736880.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.0,
-        "d": -0.12,
-        "dp": -2.7981,
+        "c": 3.99,
+        "d": -0.01,
+        "dp": -0.2325,
         "regular": 4.0,
-        "reg_d": -0.12,
-        "reg_dp": -2.7981,
+        "reg_d": -0.11,
+        "reg_dp": -2.6764,
         "pre": null,
-        "post": null,
+        "post": 3.99,
         "prev_close": 4.11,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Clear Street’s $247 Target Says AeroVironment’s Selloff Went Too Far",
-          "datetime": 1796939917,
+          "headline": "Ondas Sential stock had a tough year, but its CEO touts its big revenue jump",
+          "datetime": 1797026316,
           "source": "Yahoo Finance",
-          "url": "https://www.tikr.com/blog/clear-streets-247-target-says-aerovironments-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261210-5ppr9627"
+          "url": "https://finance.yahoo.com/video/ondas-sential-stock-had-a-tough-year-but-its-ceo-touts-its-big-revenue-jump-222223154.html"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 179.43,
-        "d": -1.44,
-        "dp": -0.7989,
-        "regular": 179.43,
-        "reg_d": -1.44,
-        "reg_dp": -0.7989,
+        "c": 180.0,
+        "d": 0.17,
+        "dp": 0.0945,
+        "regular": 179.83,
+        "reg_d": -1.04,
+        "reg_dp": -0.575,
         "pre": null,
-        "post": null,
+        "post": 180.0,
         "prev_close": 180.87,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Alex Karp: China’s government is ‘fascist masquerading as capitalists,’ but don’t underestimate it",
-          "datetime": 1796939917,
+          "headline": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
+          "datetime": 1797026316,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/alex-karp-chinas-government-is-fascist-masquerading-as-capitalists-but-dont-underestimate-it-214740824.html"
+          "url": "https://finance.yahoo.com/technology/article/palantir-ceo-alex-karp-warns-one-ai-model-to-rule-them-all-would-be-disastrous-for-the-us-230349858.html"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-11",
+    "morning": "2026-12-12",
     "evening": "2026-12-11"
   }
 }
