@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-15T04:52:30.257205+08:00",
-  "next_update_at": "2026-12-14T21:00:00Z",
+  "updated_at": "2026-12-15T05:58:33.682410+08:00",
+  "next_update_at": "2026-12-14T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,230 +19,230 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 428.66,
-        "d": -11.25,
-        "dp": -2.5573,
-        "regular": 428.66,
-        "reg_d": -11.25,
-        "reg_dp": -2.5573,
+        "c": 428.81,
+        "d": 0.62,
+        "dp": 0.1448,
+        "regular": 428.19,
+        "reg_d": -11.72,
+        "reg_dp": -2.6642,
         "pre": null,
-        "post": null,
+        "post": 428.81,
         "prev_close": 439.91,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
-          "datetime": 1797026316,
+          "headline": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
+          "datetime": 1797285513,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html"
+          "url": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 124.85,
-        "d": -2.68,
-        "dp": -2.1008,
-        "regular": 124.85,
-        "reg_d": -2.68,
-        "reg_dp": -2.1008,
+        "c": 124.36,
+        "d": 0.74,
+        "dp": 0.5986,
+        "regular": 123.62,
+        "reg_d": -3.91,
+        "reg_dp": -3.0659,
         "pre": null,
-        "post": null,
+        "post": 124.36,
         "prev_close": 127.53,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
-          "datetime": 1797026316,
+          "headline": "How China's DeepSeek is moving the AI goalposts",
+          "datetime": 1797285513,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html"
+          "url": "https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 77.96,
-        "d": 2.41,
-        "dp": 3.1899,
-        "regular": 77.96,
-        "reg_d": 2.41,
-        "reg_dp": 3.1899,
+        "c": 78.05,
+        "d": 0.06,
+        "dp": 0.0742,
+        "regular": 77.99,
+        "reg_d": 2.44,
+        "reg_dp": 3.2296,
         "pre": null,
-        "post": null,
+        "post": 78.05,
         "prev_close": 75.55,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
-          "datetime": 1797026316,
+          "headline": "Snowflake (SNOW) Is One of AI’s Clearest Software Winners",
+          "datetime": 1797285513,
           "source": "Yahoo Finance",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/11/servicenow-vs-okta-which-enterprise-software-stock-is-a-better-buy-for-2027/"
+          "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 325.66,
-        "d": -5.31,
-        "dp": -1.6044,
-        "regular": 325.66,
-        "reg_d": -5.31,
-        "reg_dp": -1.6044,
+        "c": 325.57,
+        "d": 2.37,
+        "dp": 0.7342,
+        "regular": 323.2,
+        "reg_d": -7.77,
+        "reg_dp": -2.3476,
         "pre": null,
-        "post": null,
+        "post": 325.57,
         "prev_close": 330.97,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
-          "datetime": 1797026316,
+          "headline": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
+          "datetime": 1797285513,
           "source": "Yahoo Finance",
-          "url": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/"
+          "url": "https://247wallst.com/investing/2026/12/14/cathie-woods-ark-bought-11-million-of-amd-last-week-while-selling-nvidia-amd-stock-has-sunk-25-in-a-month-despite-a-94-gain-this-year/"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 150.21,
-        "d": 1.35,
-        "dp": 0.9069,
-        "regular": 150.21,
-        "reg_d": 1.35,
-        "reg_dp": 0.9069,
+        "c": 150.31,
+        "d": 2.8,
+        "dp": 1.8982,
+        "regular": 147.51,
+        "reg_d": -1.35,
+        "reg_dp": -0.9069,
         "pre": null,
-        "post": null,
+        "post": 150.31,
         "prev_close": 148.86,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Marvell Technology (MRVL) Tests Its AI Story On A Valuation That Still Looks Cheap",
-          "datetime": 1797026316,
+          "headline": "Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400?",
+          "datetime": 1797285513,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-tests-ai-211357128.html"
+          "url": "https://247wallst.com/investing/2026/12/14/broadcom-is-up-11-in-a-week-and-nomura-sees-custom-ai-chip-shipments-roughly-doubling-what-will-it-take-to-get-avgo-stock-back-to-400/"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 762.77,
-        "d": 6.02,
-        "dp": 0.7955,
-        "regular": 762.77,
-        "reg_d": 6.02,
-        "reg_dp": 0.7955,
+        "c": 750.7,
+        "d": 11.05,
+        "dp": 1.4939,
+        "regular": 739.65,
+        "reg_d": -17.1,
+        "reg_dp": -2.2597,
         "pre": null,
-        "post": null,
+        "post": 750.7,
         "prev_close": 756.75,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Investors seek balm in tech earnings after bruising week",
-          "datetime": 1797026316,
+          "headline": "Futures rise after the worst December start since the 1980s",
+          "datetime": 1797285513,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-seek-balm-tech-earnings-101012779.html"
+          "url": "https://finance.yahoo.com/video/futures-rise-after-the-worst-december-start-since-the-1980s-135558297.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 87.05,
-        "d": 1.46,
-        "dp": 1.7,
-        "regular": 87.05,
-        "reg_d": 1.45,
-        "reg_dp": 1.7,
+        "c": 86.99,
+        "d": 0.79,
+        "dp": 0.9215,
+        "regular": 86.2,
+        "reg_d": 0.61,
+        "reg_dp": 0.7127,
         "pre": null,
-        "post": null,
+        "post": 86.99,
         "prev_close": 85.59,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Time to Buy the Dip in SanDisk (SNDK)? 5 Reasons to Believe So",
-          "datetime": 1797026316,
+          "headline": "Why Is Sandisk (SNDK) Banking On $94 Billion Of Supply Contracts?",
+          "datetime": 1797285513,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/time-buy-dip-sandisk-sndk-212600181.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-sandisk-sndk-banking-94-211118060.html"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 146.84,
-        "d": 2.08,
-        "dp": 1.4369,
-        "regular": 146.84,
-        "reg_d": 2.08,
-        "reg_dp": 1.4369,
+        "c": 146.75,
+        "d": -0.2,
+        "dp": -0.1361,
+        "regular": 146.95,
+        "reg_d": 2.19,
+        "reg_dp": 1.5128,
         "pre": null,
-        "post": null,
+        "post": 146.75,
         "prev_close": 144.76,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Broadcom's mystery AI chip customer could be SpaceX, analysts say",
-          "datetime": 1797026316,
+          "headline": "Tesla's merger premium is gone. SpaceX has nearly erased its losses.",
+          "datetime": 1797285513,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/broadcoms-mystery-ai-chip-customer-could-be-spacex-analysts-say-134736880.html"
+          "url": "https://finance.yahoo.com/technology/article/teslas-merger-premium-is-gone-spacex-has-nearly-erased-its-losses-145414341.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 3.75,
-        "d": -0.25,
-        "dp": -6.25,
-        "regular": 3.75,
-        "reg_d": -0.25,
-        "reg_dp": -6.25,
+        "c": 3.72,
+        "d": -0.0,
+        "dp": -0.043,
+        "regular": 3.72,
+        "reg_d": -0.28,
+        "reg_dp": -7.0,
         "pre": null,
-        "post": null,
+        "post": 3.72,
         "prev_close": 4.0,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Ondas Sential stock had a tough year, but its CEO touts its big revenue jump",
-          "datetime": 1797026316,
+          "headline": "Ondas Down 48% in a Year: Can the Stock Rebound in 2027?",
+          "datetime": 1797285513,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/ondas-sential-stock-had-a-tough-year-but-its-ceo-touts-its-big-revenue-jump-222223154.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-down-48-stock-rebound-134400199.html"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 177.2,
-        "d": -2.63,
-        "dp": -1.4625,
-        "regular": 177.2,
-        "reg_d": -2.63,
-        "reg_dp": -1.4625,
+        "c": 176.43,
+        "d": 0.54,
+        "dp": 0.307,
+        "regular": 175.89,
+        "reg_d": -3.94,
+        "reg_dp": -2.191,
         "pre": null,
-        "post": null,
+        "post": 176.43,
         "prev_close": 179.83,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
-          "datetime": 1797026316,
+          "headline": "Palantir Among Early Winners From Congress' Stop-Gap Funding Bill",
+          "datetime": 1797285513,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/palantir-ceo-alex-karp-warns-one-ai-model-to-rule-them-all-would-be-disastrous-for-the-us-230349858.html"
+          "url": "https://www.investors.com/news/congress-continuing-resolution-defense-funding-winners-palantir-lockheed-martin-ships-missiles-ai/?src=A00220&yptr=yahoo"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-12",
+    "morning": "2026-12-15",
     "evening": "2026-12-14"
   }
 }
