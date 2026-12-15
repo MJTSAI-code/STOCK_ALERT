@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-16T04:52:34.361288+08:00",
-  "next_update_at": "2026-12-15T21:00:00Z",
+  "updated_at": "2026-12-16T05:58:33.921336+08:00",
+  "next_update_at": "2026-12-15T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,21 +19,21 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 423.21,
-        "d": -4.98,
-        "dp": -1.163,
-        "regular": 423.21,
-        "reg_d": -4.98,
-        "reg_dp": -1.163,
+        "c": 423.16,
+        "d": 0.88,
+        "dp": 0.2084,
+        "regular": 422.28,
+        "reg_d": -5.91,
+        "reg_dp": -1.3802,
         "pre": null,
-        "post": null,
+        "post": 423.16,
         "prev_close": 428.19,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
           "headline": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
-          "datetime": 1797285513,
+          "datetime": 1797371913,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html"
         }
@@ -42,161 +42,161 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 120.13,
-        "d": -3.49,
-        "dp": -2.822,
-        "regular": 120.13,
-        "reg_d": -3.49,
-        "reg_dp": -2.822,
+        "c": 119.27,
+        "d": 0.05,
+        "dp": 0.0419,
+        "regular": 119.22,
+        "reg_d": -4.4,
+        "reg_dp": -3.5593,
         "pre": null,
-        "post": null,
+        "post": 119.27,
         "prev_close": 123.62,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "How China's DeepSeek is moving the AI goalposts",
-          "datetime": 1797285513,
+          "headline": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
+          "datetime": 1797371913,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html"
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 77.56,
-        "d": -0.43,
-        "dp": -0.5578,
-        "regular": 77.56,
-        "reg_d": -0.43,
-        "reg_dp": -0.5578,
+        "c": 77.05,
+        "d": -0.22,
+        "dp": -0.2847,
+        "regular": 77.27,
+        "reg_d": -0.72,
+        "reg_dp": -0.9232,
         "pre": null,
-        "post": null,
+        "post": 77.05,
         "prev_close": 77.99,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Snowflake (SNOW) Is One of AI’s Clearest Software Winners",
-          "datetime": 1797285513,
+          "headline": "5 AI Stocks to Buy on the Dip",
+          "datetime": 1797371913,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html"
+          "url": "https://finance.yahoo.com/technology/ai/articles/5-ai-stocks-buy-dip-172052889.html"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 319.92,
-        "d": -3.28,
-        "dp": -1.0149,
-        "regular": 319.92,
-        "reg_d": -3.28,
-        "reg_dp": -1.0149,
+        "c": 317.67,
+        "d": 0.26,
+        "dp": 0.0819,
+        "regular": 317.41,
+        "reg_d": -5.79,
+        "reg_dp": -1.7915,
         "pre": null,
-        "post": null,
+        "post": 317.67,
         "prev_close": 323.2,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
-          "datetime": 1797285513,
+          "headline": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
+          "datetime": 1797371913,
           "source": "Yahoo Finance",
-          "url": "https://247wallst.com/investing/2026/12/14/cathie-woods-ark-bought-11-million-of-amd-last-week-while-selling-nvidia-amd-stock-has-sunk-25-in-a-month-despite-a-94-gain-this-year/"
+          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-hits-200945147.html"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 151.31,
-        "d": 3.8,
-        "dp": 2.5761,
-        "regular": 151.31,
-        "reg_d": 3.8,
-        "reg_dp": 2.5761,
+        "c": 149.87,
+        "d": 0.71,
+        "dp": 0.476,
+        "regular": 149.16,
+        "reg_d": 1.65,
+        "reg_dp": 1.1186,
         "pre": null,
-        "post": null,
+        "post": 149.87,
         "prev_close": 147.51,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400?",
-          "datetime": 1797285513,
+          "headline": "Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery",
+          "datetime": 1797371913,
           "source": "Yahoo Finance",
-          "url": "https://247wallst.com/investing/2026/12/14/broadcom-is-up-11-in-a-week-and-nomura-sees-custom-ai-chip-shipments-roughly-doubling-what-will-it-take-to-get-avgo-stock-back-to-400/"
+          "url": "https://beincrypto.com/bofa-top-chip-stocks-2027-recovery/?utm_source=yahoo&utm_medium=syndication"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 754.04,
-        "d": 14.39,
-        "dp": 1.9458,
-        "regular": 754.04,
-        "reg_d": 14.39,
-        "reg_dp": 1.9459,
+        "c": 746.0,
+        "d": 2.74,
+        "dp": 0.3686,
+        "regular": 743.26,
+        "reg_d": 3.61,
+        "reg_dp": 0.4881,
         "pre": null,
-        "post": null,
+        "post": 746.0,
         "prev_close": 739.65,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Futures rise after the worst December start since the 1980s",
-          "datetime": 1797285513,
+          "headline": "Micron earnings outlook holds despite weaker memory price forecasts",
+          "datetime": 1797371913,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/futures-rise-after-the-worst-december-start-since-the-1980s-135558297.html"
+          "url": "https://www.proactiveinvestors.com/companies/news/1103617/micron-earnings-outlook-holds-despite-weaker-memory-price-forecasts-1103617.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 82.75,
-        "d": -3.44,
-        "dp": -3.9965,
-        "regular": 82.75,
-        "reg_d": -3.45,
-        "reg_dp": -3.9965,
+        "c": 81.75,
+        "d": -0.5,
+        "dp": -0.6079,
+        "regular": 82.25,
+        "reg_d": -3.95,
+        "reg_dp": -4.5824,
         "pre": null,
-        "post": null,
+        "post": 81.75,
         "prev_close": 86.2,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Why Is Sandisk (SNDK) Banking On $94 Billion Of Supply Contracts?",
-          "datetime": 1797285513,
+          "headline": "U.S. Stocks Fall Despite Oracle Rally",
+          "datetime": 1797371913,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-sandisk-sndk-banking-94-211118060.html"
+          "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?siteid=yhoof2&yptr=yahoo"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 149.78,
-        "d": 2.83,
-        "dp": 1.9258,
-        "regular": 149.78,
-        "reg_d": 2.83,
-        "reg_dp": 1.9258,
+        "c": 148.94,
+        "d": -0.31,
+        "dp": -0.2077,
+        "regular": 149.25,
+        "reg_d": 2.3,
+        "reg_dp": 1.5652,
         "pre": null,
-        "post": null,
+        "post": 148.94,
         "prev_close": 146.95,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Tesla's merger premium is gone. SpaceX has nearly erased its losses.",
-          "datetime": 1797285513,
+          "headline": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+          "datetime": 1797371913,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/teslas-merger-premium-is-gone-spacex-has-nearly-erased-its-losses-145414341.html"
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo"
         }
       ]
     },
@@ -204,20 +204,20 @@
       "name": "Ondas Inc",
       "quote": {
         "c": 3.62,
-        "d": -0.1,
-        "dp": -2.6882,
-        "regular": 3.62,
-        "reg_d": -0.1,
-        "reg_dp": -2.6882,
+        "d": -0.01,
+        "dp": -0.2755,
+        "regular": 3.63,
+        "reg_d": -0.09,
+        "reg_dp": -2.4194,
         "pre": null,
-        "post": null,
+        "post": 3.62,
         "prev_close": 3.72,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
           "headline": "Ondas Down 48% in a Year: Can the Stock Rebound in 2027?",
-          "datetime": 1797285513,
+          "datetime": 1797371913,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-down-48-stock-rebound-134400199.html"
         }
@@ -226,23 +226,23 @@
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 178.3,
-        "d": 2.41,
-        "dp": 1.3702,
-        "regular": 178.3,
-        "reg_d": 2.41,
-        "reg_dp": 1.3702,
+        "c": 177.62,
+        "d": -0.34,
+        "dp": -0.1911,
+        "regular": 177.96,
+        "reg_d": 2.07,
+        "reg_dp": 1.1769,
         "pre": null,
-        "post": null,
+        "post": 177.62,
         "prev_close": 175.89,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Palantir Among Early Winners From Congress' Stop-Gap Funding Bill",
-          "datetime": 1797285513,
+          "headline": "Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms",
+          "datetime": 1797371913,
           "source": "Yahoo Finance",
-          "url": "https://www.investors.com/news/congress-continuing-resolution-defense-funding-winners-palantir-lockheed-martin-ships-missiles-ai/?src=A00220&yptr=yahoo"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-173700423.html"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-15",
+    "morning": "2026-12-16",
     "evening": "2026-12-15"
   }
 }
