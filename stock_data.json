@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-17T04:52:33.271397+08:00",
-  "next_update_at": "2026-12-16T21:00:00Z",
+  "updated_at": "2026-12-17T05:32:41.351173+08:00",
+  "next_update_at": "2026-12-16T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,184 +19,184 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 423.72,
-        "d": 1.44,
-        "dp": 0.341,
-        "regular": 423.72,
-        "reg_d": 1.44,
-        "reg_dp": 0.341,
+        "c": 423.58,
+        "d": 1.29,
+        "dp": 0.3051,
+        "regular": 422.29,
+        "reg_d": 0.01,
+        "reg_dp": 0.0024,
         "pre": null,
-        "post": null,
+        "post": 423.58,
         "prev_close": 422.28,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
-          "datetime": 1797371913,
+          "headline": "Cybersecurity experts say don't panic about recent AI announcements",
+          "datetime": 1797456761,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html"
+          "url": "https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 124.08,
-        "d": 4.86,
-        "dp": 4.0769,
-        "regular": 124.08,
-        "reg_d": 4.86,
-        "reg_dp": 4.0769,
+        "c": 123.43,
+        "d": 0.15,
+        "dp": 0.1217,
+        "regular": 123.28,
+        "reg_d": 4.06,
+        "reg_dp": 3.4055,
         "pre": null,
-        "post": null,
+        "post": 123.43,
         "prev_close": 119.22,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
-          "datetime": 1797371913,
+          "headline": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+          "datetime": 1797456761,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"
+          "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 76.13,
-        "d": -1.14,
-        "dp": -1.4753,
-        "regular": 76.13,
-        "reg_d": -1.14,
-        "reg_dp": -1.4753,
+        "c": 76.07,
+        "d": 0.16,
+        "dp": 0.2156,
+        "regular": 75.91,
+        "reg_d": -1.36,
+        "reg_dp": -1.7601,
         "pre": null,
-        "post": null,
+        "post": 76.07,
         "prev_close": 77.27,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "5 AI Stocks to Buy on the Dip",
-          "datetime": 1797371913,
+          "headline": "Salesforce’s AI Push Could Hurt the Business That Built It",
+          "datetime": 1797456761,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/5-ai-stocks-buy-dip-172052889.html"
+          "url": "https://www.barrons.com/articles/salesforce-stock-sell-ai-software-55c5694e?siteid=yhoof2&yptr=yahoo"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 334.13,
-        "d": 16.72,
-        "dp": 5.2688,
-        "regular": 334.13,
-        "reg_d": 16.72,
-        "reg_dp": 5.2688,
+        "c": 334.65,
+        "d": 1.25,
+        "dp": 0.3749,
+        "regular": 333.4,
+        "reg_d": 15.99,
+        "reg_dp": 5.0376,
         "pre": null,
-        "post": null,
+        "post": 334.65,
         "prev_close": 317.41,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
-          "datetime": 1797371913,
+          "headline": "TSMC to build $22.6 billion chip-making campus in Texas",
+          "datetime": 1797456761,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-hits-200945147.html"
+          "url": "https://finance.yahoo.com/video/tsmc-to-build-226-billion-chip-making-campus-in-texas-150715381.html"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 160.4,
-        "d": 11.24,
-        "dp": 7.5355,
-        "regular": 160.4,
-        "reg_d": 11.24,
-        "reg_dp": 7.5355,
+        "c": 159.65,
+        "d": 0.5,
+        "dp": 0.3142,
+        "regular": 159.15,
+        "reg_d": 9.99,
+        "reg_dp": 6.6975,
         "pre": null,
-        "post": null,
+        "post": 159.65,
         "prev_close": 149.16,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery",
-          "datetime": 1797371913,
+          "headline": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
+          "datetime": 1797456761,
           "source": "Yahoo Finance",
-          "url": "https://beincrypto.com/bofa-top-chip-stocks-2027-recovery/?utm_source=yahoo&utm_medium=syndication"
+          "url": "https://247wallst.com/investing/2026/12/16/the-robust-growth-continues-in-q1-2027-says-broadcom-ceo-hock-tan-the-stock-just-rose-4-extending-a-17-one-week-rally/"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 807.83,
-        "d": 64.57,
-        "dp": 8.6874,
-        "regular": 807.83,
-        "reg_d": 64.57,
-        "reg_dp": 8.6874,
+        "c": 808.32,
+        "d": 6.53,
+        "dp": 0.8144,
+        "regular": 801.79,
+        "reg_d": 58.53,
+        "reg_dp": 7.8748,
         "pre": null,
-        "post": null,
+        "post": 808.32,
         "prev_close": 743.26,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Micron earnings outlook holds despite weaker memory price forecasts",
-          "datetime": 1797371913,
+          "headline": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+          "datetime": 1797456761,
           "source": "Yahoo Finance",
-          "url": "https://www.proactiveinvestors.com/companies/news/1103617/micron-earnings-outlook-holds-despite-weaker-memory-price-forecasts-1103617.html"
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 91.9,
-        "d": 9.65,
-        "dp": 11.7296,
-        "regular": 91.9,
-        "reg_d": 9.65,
-        "reg_dp": 11.7296,
+        "c": 92.82,
+        "d": 0.81,
+        "dp": 0.8801,
+        "regular": 92.01,
+        "reg_d": 9.76,
+        "reg_dp": 11.8663,
         "pre": null,
-        "post": null,
+        "post": 92.82,
         "prev_close": 82.25,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "U.S. Stocks Fall Despite Oracle Rally",
-          "datetime": 1797371913,
+          "headline": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+          "datetime": 1797456761,
           "source": "Yahoo Finance",
-          "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?siteid=yhoof2&yptr=yahoo"
+          "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 148.3,
-        "d": -0.95,
-        "dp": -0.6365,
-        "regular": 148.3,
-        "reg_d": -0.95,
-        "reg_dp": -0.6365,
+        "c": 147.3,
+        "d": 0.09,
+        "dp": 0.0625,
+        "regular": 147.21,
+        "reg_d": -2.04,
+        "reg_dp": -1.3668,
         "pre": null,
-        "post": null,
+        "post": 147.3,
         "prev_close": 149.25,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-          "datetime": 1797371913,
+          "headline": "Wells Fargo issues clear message on SpaceX as shares hit kids’ Trump Accounts — how high they could go",
+          "datetime": 1797456761,
           "source": "Yahoo Finance",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo"
+          "url": "https://nypost.com/2026/12/16/business/wells-fargo-changes-spacex-prediction-as-shares-hit-kids-accounts/"
         }
       ]
     },
@@ -204,45 +204,45 @@
       "name": "Ondas Inc",
       "quote": {
         "c": 3.75,
-        "d": 0.11,
-        "dp": 3.168,
-        "regular": 3.75,
-        "reg_d": 0.12,
-        "reg_dp": 3.168,
+        "d": 0.02,
+        "dp": 0.5362,
+        "regular": 3.73,
+        "reg_d": 0.1,
+        "reg_dp": 2.7548,
         "pre": null,
-        "post": null,
+        "post": 3.75,
         "prev_close": 3.63,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Ondas Down 48% in a Year: Can the Stock Rebound in 2027?",
-          "datetime": 1797371913,
+          "headline": "Ondas Halved Over 6 Months: A Wall Street Analyst Says 590% Returns Will Materialize Within a Year",
+          "datetime": 1797456761,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-down-48-stock-rebound-134400199.html"
+          "url": "https://247wallst.com/investing/2026/12/16/ondas-halved-over-6-months-a-wall-street-analyst-says-590-returns-will-materialize-within-a-year/"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 182.97,
-        "d": 5.01,
-        "dp": 2.8152,
-        "regular": 182.97,
-        "reg_d": 5.01,
-        "reg_dp": 2.8152,
+        "c": 182.84,
+        "d": -0.12,
+        "dp": -0.0679,
+        "regular": 182.96,
+        "reg_d": 5.0,
+        "reg_dp": 2.8096,
         "pre": null,
-        "post": null,
+        "post": 182.84,
         "prev_close": 177.96,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms",
-          "datetime": 1797371913,
+          "headline": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
+          "datetime": 1797456761,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-173700423.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/data-partnership-expansion-could-big-201004736.html"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-16",
+    "morning": "2026-12-17",
     "evening": "2026-12-16"
   }
 }
