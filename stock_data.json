@@ -1,6 +1,6 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-16T17:44:25.723831+08:00",
+  "updated_at": "2026-12-16T17:58:29.021868+08:00",
   "next_update_at": "2026-12-16T10:30:00Z",
   "stocks": [
     "MSFT",
@@ -19,13 +19,13 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 425.4,
-        "d": 3.12,
-        "dp": 0.7388,
+        "c": 425.0,
+        "d": 2.72,
+        "dp": 0.6441,
         "regular": 422.28,
         "reg_d": -5.91,
         "reg_dp": -1.3802,
-        "pre": 425.4,
+        "pre": 425.0,
         "post": null,
         "prev_close": 428.19,
         "phase": "盤前"
@@ -42,13 +42,13 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 121.2,
-        "d": 1.98,
-        "dp": 1.6608,
+        "c": 121.25,
+        "d": 2.03,
+        "dp": 1.7027,
         "regular": 119.22,
         "reg_d": -4.4,
         "reg_dp": -3.5593,
-        "pre": 121.2,
+        "pre": 121.25,
         "post": null,
         "prev_close": 123.62,
         "phase": "盤前"
@@ -65,13 +65,13 @@
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 77.3,
-        "d": 0.03,
-        "dp": 0.0388,
+        "c": 77.4,
+        "d": 0.13,
+        "dp": 0.1682,
         "regular": 77.27,
         "reg_d": -0.72,
         "reg_dp": -0.9232,
-        "pre": 77.3,
+        "pre": 77.4,
         "post": null,
         "prev_close": 77.99,
         "phase": "盤前"
@@ -88,13 +88,13 @@
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 323.85,
-        "d": 6.46,
-        "dp": 2.0353,
+        "c": 325.13,
+        "d": 7.74,
+        "dp": 2.4386,
         "regular": 317.41,
         "reg_d": -5.79,
         "reg_dp": -1.7915,
-        "pre": 323.85,
+        "pre": 325.13,
         "post": null,
         "prev_close": 323.2,
         "phase": "盤前"
@@ -111,13 +111,13 @@
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 153.6,
-        "d": 4.44,
-        "dp": 2.9767,
+        "c": 153.16,
+        "d": 4.0,
+        "dp": 2.6817,
         "regular": 149.16,
         "reg_d": 1.65,
         "reg_dp": 1.1186,
-        "pre": 153.6,
+        "pre": 153.16,
         "post": null,
         "prev_close": 147.51,
         "phase": "盤前"
@@ -134,13 +134,13 @@
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 766.4,
-        "d": 23.14,
-        "dp": 3.1133,
+        "c": 766.55,
+        "d": 23.29,
+        "dp": 3.1335,
         "regular": 743.26,
         "reg_d": 3.61,
         "reg_dp": 0.4881,
-        "pre": 766.4,
+        "pre": 766.55,
         "post": null,
         "prev_close": 739.65,
         "phase": "盤前"
@@ -157,13 +157,13 @@
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 84.8,
-        "d": 2.55,
-        "dp": 3.1003,
+        "c": 84.93,
+        "d": 2.68,
+        "dp": 3.2584,
         "regular": 82.25,
         "reg_d": -3.95,
         "reg_dp": -4.5824,
-        "pre": 84.8,
+        "pre": 84.93,
         "post": null,
         "prev_close": 86.2,
         "phase": "盤前"
@@ -180,13 +180,13 @@
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 150.3,
-        "d": 1.05,
-        "dp": 0.7035,
+        "c": 150.23,
+        "d": 0.98,
+        "dp": 0.6566,
         "regular": 149.25,
         "reg_d": 2.3,
         "reg_dp": 1.5652,
-        "pre": 150.3,
+        "pre": 150.23,
         "post": null,
         "prev_close": 146.95,
         "phase": "盤前"
@@ -226,13 +226,13 @@
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 179.98,
-        "d": 2.02,
-        "dp": 1.1351,
+        "c": 179.65,
+        "d": 1.69,
+        "dp": 0.9496,
         "regular": 177.96,
         "reg_d": 2.07,
         "reg_dp": 1.1769,
-        "pre": 179.98,
+        "pre": 179.65,
         "post": null,
         "prev_close": 175.89,
         "phase": "盤前"
@@ -272,6 +272,6 @@
   },
   "alert_sent": {
     "morning": "2026-12-16",
-    "evening": "2026-12-15"
+    "evening": "2026-12-16"
   }
 }
