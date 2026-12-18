@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-19T04:52:37.346740+08:00",
-  "next_update_at": "2026-12-18T21:00:00Z",
+  "updated_at": "2026-12-19T05:47:05.408799+08:00",
+  "next_update_at": "2026-12-18T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,230 +19,230 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 451.22,
-        "d": 12.02,
-        "dp": 2.7368,
-        "regular": 451.22,
-        "reg_d": 12.02,
-        "reg_dp": 2.7368,
+        "c": 452.15,
+        "d": 0.0,
+        "dp": 0.0,
+        "regular": 452.15,
+        "reg_d": 12.95,
+        "reg_dp": 2.9485,
         "pre": null,
-        "post": null,
+        "post": 452.15,
         "prev_close": 439.2,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Why Microsoft could be the 'best cybersecurity company in the world'",
-          "datetime": 1797546165,
+          "headline": "IREN Stock’s Massive Sell-Off May Be Overlooking One Key Detail",
+          "datetime": 1797630425,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/why-microsoft-could-be-the-best-cybersecurity-company-in-the-world-194827189.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-massive-sell-off-211600375.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 140.04,
-        "d": 2.27,
-        "dp": 1.6477,
-        "regular": 140.04,
-        "reg_d": 2.27,
-        "reg_dp": 1.6477,
+        "c": 140.91,
+        "d": -0.31,
+        "dp": -0.2195,
+        "regular": 141.22,
+        "reg_d": 3.45,
+        "reg_dp": 2.5042,
         "pre": null,
-        "post": null,
+        "post": 140.91,
         "prev_close": 137.77,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
-          "datetime": 1797546165,
+          "headline": "Nvidia board talked to administration on Huang return day after removal: NYT",
+          "datetime": 1797630425,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html"
+          "url": "https://finance.yahoo.com/video/nvidia-board-talked-to-administration-on-huang-return-day-after-removal-nyt-213710445.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 79.44,
-        "d": 0.29,
-        "dp": 0.3728,
-        "regular": 79.44,
-        "reg_d": 0.3,
-        "reg_dp": 0.3728,
+        "c": 79.64,
+        "d": 0.15,
+        "dp": 0.1867,
+        "regular": 79.49,
+        "reg_d": 0.35,
+        "reg_dp": 0.4423,
         "pre": null,
-        "post": null,
+        "post": 79.64,
         "prev_close": 79.14,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Oracle, ServiceNow and Snowflake Among Mizuho's Top Software Stock Picks for 2027",
-          "datetime": 1797546165,
+          "headline": "Adobe’s Zero-Growth Guide Is “Your Last Flashing Red Warning Sign.” The SaaSpocalypse is Here.",
+          "datetime": 1797630425,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/articles/oracle-servicenow-snowflake-among-mizuhos-164353466.html"
+          "url": "https://www.tikr.com/blog/adobes-zero-growth-guide-is-your-last-flashing-red-warning-sign-the-saaspocalypse-is-here?ref=yahoofinance&tlnk=yf-261218-p75wf4cm"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 355.27,
-        "d": -1.8,
-        "dp": -0.5041,
-        "regular": 355.27,
-        "reg_d": -1.8,
-        "reg_dp": -0.5041,
+        "c": 354.99,
+        "d": -0.07,
+        "dp": -0.0197,
+        "regular": 355.06,
+        "reg_d": -2.01,
+        "reg_dp": -0.5629,
         "pre": null,
-        "post": null,
+        "post": 354.99,
         "prev_close": 357.07,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
-          "datetime": 1797546165,
+          "headline": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
+          "datetime": 1797630425,
           "source": "Yahoo Finance",
-          "url": "https://www.fool.com/investing/2026/12/17/prediction-taiwan-semiconductor-s-stock-will-be-worth-this-much-by-2030/"
+          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-plans-211042899.html"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 173.56,
-        "d": -3.12,
-        "dp": -1.7687,
-        "regular": 173.56,
-        "reg_d": -3.12,
-        "reg_dp": -1.7687,
+        "c": 174.75,
+        "d": -0.45,
+        "dp": -0.2568,
+        "regular": 175.2,
+        "reg_d": -1.49,
+        "reg_dp": -0.8405,
         "pre": null,
-        "post": null,
+        "post": 174.75,
         "prev_close": 176.69,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally",
-          "datetime": 1797546165,
+          "headline": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
+          "datetime": 1797630425,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-stocks-surge-8-175527017.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-tsmc-berkshire-201500720.html"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 803.1,
-        "d": -56.72,
-        "dp": -6.5962,
-        "regular": 803.1,
-        "reg_d": -56.71,
-        "reg_dp": -6.5962,
+        "c": 804.05,
+        "d": -2.32,
+        "dp": -0.2877,
+        "regular": 806.37,
+        "reg_d": -53.44,
+        "reg_dp": -6.2153,
         "pre": null,
-        "post": null,
+        "post": 804.05,
         "prev_close": 859.81,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Micron earnings: What they reveal about the AI boom",
-          "datetime": 1797546165,
+          "headline": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
+          "datetime": 1797630425,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/micron-earnings-what-they-reveal-about-the-ai-boom-213443400.html"
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 91.07,
-        "d": -5.48,
-        "dp": -5.6758,
-        "regular": 91.07,
-        "reg_d": -5.48,
-        "reg_dp": -5.6758,
+        "c": 91.69,
+        "d": -0.63,
+        "dp": -0.6788,
+        "regular": 92.32,
+        "reg_d": -4.23,
+        "reg_dp": -4.3811,
         "pre": null,
-        "post": null,
+        "post": 91.69,
         "prev_close": 96.55,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
-          "datetime": 1797546165,
+          "headline": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
+          "datetime": 1797630425,
           "source": "Yahoo Finance",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo"
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 154.81,
-        "d": 2.4,
-        "dp": 1.5747,
-        "regular": 154.81,
-        "reg_d": 2.4,
-        "reg_dp": 1.5747,
+        "c": 154.56,
+        "d": 0.56,
+        "dp": 0.3636,
+        "regular": 154.0,
+        "reg_d": 1.59,
+        "reg_dp": 1.0432,
         "pre": null,
-        "post": null,
+        "post": 154.56,
         "prev_close": 152.41,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Musk disputes SpaceX chip report as Broadcom says 5 customers drive half its sales",
-          "datetime": 1797546165,
+          "headline": "SpaceX goes for first-ever Starship double rocket catch this weekend",
+          "datetime": 1797630425,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcom-says-5-customers-drive-half-its-sales-165851446.html"
+          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.7,
-        "d": 0.48,
-        "dp": 11.2559,
-        "regular": 4.7,
-        "reg_d": 0.48,
-        "reg_dp": 11.2559,
+        "c": 4.71,
+        "d": 0.03,
+        "dp": 0.641,
+        "regular": 4.68,
+        "reg_d": 0.46,
+        "reg_dp": 10.9005,
         "pre": null,
-        "post": null,
+        "post": 4.71,
         "prev_close": 4.22,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Ondas stock rises as Cyberhawk wins FAA waiver for 4 drones per pilot",
-          "datetime": 1797546165,
+          "headline": "Ondas Climbs 5% After Its DZYNE Unit Wins a $500 Million Army Counter-Drone Contract, but the Stock Is Still Down 55% in 2026",
+          "datetime": 1797630425,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-stock-rises-cyberhawk-wins-164110057.html"
+          "url": "https://247wallst.com/investing/2026/12/18/ondas-climbs-5-after-its-dzyne-unit-wins-a-500-million-army-counter-drone-contract-but-the-stock-is-still-down-55-in-2026/"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 203.07,
-        "d": 8.27,
-        "dp": 4.2471,
-        "regular": 203.07,
-        "reg_d": 8.27,
-        "reg_dp": 4.2471,
+        "c": 205.0,
+        "d": 0.74,
+        "dp": 0.3623,
+        "regular": 204.26,
+        "reg_d": 9.46,
+        "reg_dp": 4.8563,
         "pre": null,
-        "post": null,
+        "post": 205.0,
         "prev_close": 194.8,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
-          "datetime": 1797546165,
+          "headline": "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
+          "datetime": 1797630425,
           "source": "Yahoo Finance",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo"
+          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-stock-pltr-could-reach-213600324.html"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-18",
+    "morning": "2026-12-19",
     "evening": "2026-12-18"
   }
 }
