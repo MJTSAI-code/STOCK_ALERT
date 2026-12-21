@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-22T05:29:08.063437+08:00",
-  "next_update_at": "2026-12-21T22:00:00Z",
+  "updated_at": "2026-12-22T05:58:43.767749+08:00",
+  "next_update_at": "2026-12-21T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,21 +19,21 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 459.68,
-        "d": 0.92,
-        "dp": 0.2005,
+        "c": 459.8,
+        "d": 1.04,
+        "dp": 0.2277,
         "regular": 458.76,
         "reg_d": 6.61,
         "reg_dp": 1.4619,
         "pre": null,
-        "post": 459.68,
+        "post": 459.8,
         "prev_close": 452.15,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
-          "datetime": 1797888548,
+          "datetime": 1797890323,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html"
         }
@@ -42,21 +42,21 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 141.53,
-        "d": 0.09,
-        "dp": 0.0636,
+        "c": 141.29,
+        "d": -0.15,
+        "dp": -0.1034,
         "regular": 141.44,
         "reg_d": 0.22,
         "reg_dp": 0.1558,
         "pre": null,
-        "post": 141.53,
+        "post": 141.29,
         "prev_close": 141.22,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Stocks close higher to start the holiday week",
-          "datetime": 1797888548,
+          "datetime": 1797890323,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html"
         }
@@ -65,21 +65,21 @@
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 78.68,
-        "d": 0.09,
-        "dp": 0.1145,
+        "c": 78.71,
+        "d": 0.12,
+        "dp": 0.1588,
         "regular": 78.59,
         "reg_d": -0.9,
         "reg_dp": -1.1322,
         "pre": null,
-        "post": 78.68,
+        "post": 78.71,
         "prev_close": 79.49,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Musk: “Training on Your Data” Just Means Fixing Grok Bot’s Mistakes. Corporate Buyers Will Want That in Writing",
-          "datetime": 1797888548,
+          "datetime": 1797890323,
           "source": "Yahoo Finance",
           "url": "https://www.tikr.com/blog/musk-training-on-your-data-just-means-fixing-grok-bots-mistakes-corporate-buyers-will-want-that-in-writing?ref=yahoofinance&tlnk=yf-261221-589p2v43"
         }
@@ -88,21 +88,21 @@
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 357.89,
-        "d": -0.15,
-        "dp": -0.0418,
+        "c": 357.5,
+        "d": -0.54,
+        "dp": -0.1508,
         "regular": 358.04,
         "reg_d": 2.98,
         "reg_dp": 0.8393,
         "pre": null,
-        "post": 357.89,
+        "post": 357.5,
         "prev_close": 355.06,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "GlobalFoundries Is Up 13% in 2026 but Has Lost More Than Half Its Value Since May. Time to Buy?",
-          "datetime": 1797888548,
+          "datetime": 1797890323,
           "source": "Yahoo Finance",
           "url": "https://www.tikr.com/blog/globalfoundries-is-up-16-in-2026-but-has-lost-more-than-half-its-value-since-may-time-to-buy?ref=yahoofinance&tlnk=yf-261221-cxjw7458"
         }
@@ -111,21 +111,21 @@
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 174.0,
-        "d": -0.9,
-        "dp": -0.5146,
+        "c": 173.13,
+        "d": -1.77,
+        "dp": -1.012,
         "regular": 174.9,
         "reg_d": -0.3,
         "reg_dp": -0.1712,
         "pre": null,
-        "post": 174.0,
+        "post": 173.13,
         "prev_close": 175.2,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Is Marvell Stock Priced Right Against Its Chip Peers?",
-          "datetime": 1797888548,
+          "datetime": 1797890323,
           "source": "Yahoo Finance",
           "url": "https://www.trefis.com/stock/mrvl/articles/637040/is-marvell-stock-priced-right-against-its-chip-peers/2026-12-21"
         }
@@ -134,21 +134,21 @@
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 799.31,
-        "d": -0.69,
-        "dp": -0.0862,
+        "c": 797.96,
+        "d": -2.04,
+        "dp": -0.2552,
         "regular": 800.0,
         "reg_d": -6.37,
         "reg_dp": -0.79,
         "pre": null,
-        "post": 799.31,
+        "post": 797.96,
         "prev_close": 806.37,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "Export controls are the new hottest issue in AI: What to watch this week",
-          "datetime": 1797888548,
+          "datetime": 1797890323,
           "source": "Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html"
         }
@@ -157,67 +157,67 @@
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 91.65,
-        "d": -0.2,
-        "dp": -0.2177,
+        "c": 91.38,
+        "d": -0.47,
+        "dp": -0.5117,
         "regular": 91.85,
         "reg_d": -0.47,
         "reg_dp": -0.5091,
         "pre": null,
-        "post": 91.65,
+        "post": 91.38,
         "prev_close": 92.32,
         "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Wall Street Analysts Say This AI Stock Could Double by the End of 2027",
-          "datetime": 1797888548,
+          "headline": "Why Sandisk Stock Is Still Going Down",
+          "datetime": 1797890323,
           "source": "Yahoo Finance",
-          "url": "https://www.fool.com/investing/2026/12/21/wall-street-analysts-say-this-ai-stock-could-double-by-the-end-of-2027/"
+          "url": "https://www.fool.com/investing/2026/12/21/why-sandisk-stock-is-still-going-down/"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 153.17,
-        "d": 1.4,
-        "dp": 0.9224,
+        "c": 153.0,
+        "d": 1.23,
+        "dp": 0.8104,
         "regular": 151.77,
         "reg_d": -2.23,
         "reg_dp": -1.4481,
         "pre": null,
-        "post": 153.17,
+        "post": 153.0,
         "prev_close": 154.0,
         "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Trump thanks Musk, Dells, Anthropic co-founder for Account contributions",
-          "datetime": 1797888548,
+          "headline": "SpaceX launches Starship 16 following fuel leak delay",
+          "datetime": 1797890323,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/trump-thanks-musk-dells-anthropic-co-founder-for-account-contributions-202149116.html"
+          "url": "https://finance.yahoo.com/video/spacex-launches-starship-16-following-fuel-leak-delay-213244899.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 5.17,
-        "d": 0.02,
-        "dp": 0.3883,
+        "c": 5.15,
+        "d": 0.0,
+        "dp": 0.0155,
         "regular": 5.15,
         "reg_d": 0.47,
         "reg_dp": 10.0427,
         "pre": null,
-        "post": 5.17,
+        "post": 5.15,
         "prev_close": 4.68,
         "phase": "盤後"
       },
       "news": [
         {
           "headline": "What Next For Ondas Stock After The Jump?",
-          "datetime": 1797888548,
+          "datetime": 1797890323,
           "source": "Yahoo Finance",
           "url": "https://www.trefis.com/stock/onds/articles/637315/what-next-for-ondas-stock-after-the-jump/2026-12-21"
         }
@@ -228,7 +228,7 @@
       "quote": {
         "c": 206.5,
         "d": -0.54,
-        "dp": -0.2608,
+        "dp": -0.2607,
         "regular": 207.04,
         "reg_d": 2.78,
         "reg_dp": 1.361,
@@ -239,10 +239,10 @@
       },
       "news": [
         {
-          "headline": "Palantir vs. Snowflake: The Rare Phenomenon That Revenue Trends Reveal to Investors About These AI Data Companies",
-          "datetime": 1797888548,
+          "headline": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
+          "datetime": 1797890323,
           "source": "Yahoo Finance",
-          "url": "https://www.fool.com/coverage/charts/2026/12/21/palantir-vs-snowflake-the-rare-phenomenon-that-revenue-trends-reveal-to-investors-about-these-ai-data-companies/"
+          "url": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027/"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-19",
+    "morning": "2026-12-22",
     "evening": "2026-12-21"
   }
 }
