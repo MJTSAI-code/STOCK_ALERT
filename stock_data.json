@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-22T04:52:36.164460+08:00",
-  "next_update_at": "2026-12-21T21:00:00Z",
+  "updated_at": "2026-12-22T05:29:08.063437+08:00",
+  "next_update_at": "2026-12-21T22:00:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,230 +19,230 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 458.92,
-        "d": 6.77,
-        "dp": 1.4973,
-        "regular": 458.92,
-        "reg_d": 6.77,
-        "reg_dp": 1.4973,
+        "c": 459.68,
+        "d": 0.92,
+        "dp": 0.2005,
+        "regular": 458.76,
+        "reg_d": 6.61,
+        "reg_dp": 1.4619,
         "pre": null,
-        "post": null,
+        "post": 459.68,
         "prev_close": 452.15,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "IREN Stock’s Massive Sell-Off May Be Overlooking One Key Detail",
-          "datetime": 1797631117,
+          "headline": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+          "datetime": 1797888548,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-massive-sell-off-211600375.html"
+          "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 140.52,
-        "d": -0.7,
-        "dp": -0.4957,
-        "regular": 140.52,
-        "reg_d": -0.7,
-        "reg_dp": -0.4957,
+        "c": 141.53,
+        "d": 0.09,
+        "dp": 0.0636,
+        "regular": 141.44,
+        "reg_d": 0.22,
+        "reg_dp": 0.1558,
         "pre": null,
-        "post": null,
+        "post": 141.53,
         "prev_close": 141.22,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
-          "datetime": 1797631117,
+          "headline": "Stocks close higher to start the holiday week",
+          "datetime": 1797888548,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html"
+          "url": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 78.57,
-        "d": -0.92,
-        "dp": -1.1573,
-        "regular": 78.57,
-        "reg_d": -0.92,
-        "reg_dp": -1.1573,
+        "c": 78.68,
+        "d": 0.09,
+        "dp": 0.1145,
+        "regular": 78.59,
+        "reg_d": -0.9,
+        "reg_dp": -1.1322,
         "pre": null,
-        "post": null,
+        "post": 78.68,
         "prev_close": 79.49,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Adobe’s Zero-Growth Guide Is “Your Last Flashing Red Warning Sign.” The SaaSpocalypse is Here.",
-          "datetime": 1797631117,
+          "headline": "Musk: “Training on Your Data” Just Means Fixing Grok Bot’s Mistakes. Corporate Buyers Will Want That in Writing",
+          "datetime": 1797888548,
           "source": "Yahoo Finance",
-          "url": "https://www.tikr.com/blog/adobes-zero-growth-guide-is-your-last-flashing-red-warning-sign-the-saaspocalypse-is-here?ref=yahoofinance&tlnk=yf-261218-p75wf4cm"
+          "url": "https://www.tikr.com/blog/musk-training-on-your-data-just-means-fixing-grok-bots-mistakes-corporate-buyers-will-want-that-in-writing?ref=yahoofinance&tlnk=yf-261221-589p2v43"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 356.54,
-        "d": 1.48,
-        "dp": 0.4154,
-        "regular": 356.54,
-        "reg_d": 1.48,
-        "reg_dp": 0.4154,
+        "c": 357.89,
+        "d": -0.15,
+        "dp": -0.0418,
+        "regular": 358.04,
+        "reg_d": 2.98,
+        "reg_dp": 0.8393,
         "pre": null,
-        "post": null,
+        "post": 357.89,
         "prev_close": 355.06,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
-          "datetime": 1797631117,
+          "headline": "GlobalFoundries Is Up 13% in 2026 but Has Lost More Than Half Its Value Since May. Time to Buy?",
+          "datetime": 1797888548,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-plans-211042899.html"
+          "url": "https://www.tikr.com/blog/globalfoundries-is-up-16-in-2026-but-has-lost-more-than-half-its-value-since-may-time-to-buy?ref=yahoofinance&tlnk=yf-261221-cxjw7458"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 172.03,
-        "d": -3.18,
-        "dp": -1.8122,
-        "regular": 172.03,
-        "reg_d": -3.17,
-        "reg_dp": -1.8122,
+        "c": 174.0,
+        "d": -0.9,
+        "dp": -0.5146,
+        "regular": 174.9,
+        "reg_d": -0.3,
+        "reg_dp": -0.1712,
         "pre": null,
-        "post": null,
+        "post": 174.0,
         "prev_close": 175.2,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
-          "datetime": 1797631117,
+          "headline": "Is Marvell Stock Priced Right Against Its Chip Peers?",
+          "datetime": 1797888548,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-tsmc-berkshire-201500720.html"
+          "url": "https://www.trefis.com/stock/mrvl/articles/637040/is-marvell-stock-priced-right-against-its-chip-peers/2026-12-21"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 791.79,
-        "d": -14.58,
-        "dp": -1.8081,
-        "regular": 791.79,
-        "reg_d": -14.58,
-        "reg_dp": -1.8081,
+        "c": 799.31,
+        "d": -0.69,
+        "dp": -0.0862,
+        "regular": 800.0,
+        "reg_d": -6.37,
+        "reg_dp": -0.79,
         "pre": null,
-        "post": null,
+        "post": 799.31,
         "prev_close": 806.37,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Markets close out a roller-coaster week as chip stocks rebound",
-          "datetime": 1797631117,
+          "headline": "Export controls are the new hottest issue in AI: What to watch this week",
+          "datetime": 1797888548,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html"
+          "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 91.12,
-        "d": -1.2,
-        "dp": -1.296,
-        "regular": 91.12,
-        "reg_d": -1.2,
-        "reg_dp": -1.296,
+        "c": 91.65,
+        "d": -0.2,
+        "dp": -0.2177,
+        "regular": 91.85,
+        "reg_d": -0.47,
+        "reg_dp": -0.5091,
         "pre": null,
-        "post": null,
+        "post": 91.65,
         "prev_close": 92.32,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-          "datetime": 1797631117,
+          "headline": "Wall Street Analysts Say This AI Stock Could Double by the End of 2027",
+          "datetime": 1797888548,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
+          "url": "https://www.fool.com/investing/2026/12/21/wall-street-analysts-say-this-ai-stock-could-double-by-the-end-of-2027/"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 151.93,
-        "d": -2.07,
-        "dp": -1.3442,
-        "regular": 151.93,
-        "reg_d": -2.07,
-        "reg_dp": -1.3442,
+        "c": 153.17,
+        "d": 1.4,
+        "dp": 0.9224,
+        "regular": 151.77,
+        "reg_d": -2.23,
+        "reg_dp": -1.4481,
         "pre": null,
-        "post": null,
+        "post": 153.17,
         "prev_close": 154.0,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "SpaceX goes for first-ever Starship double rocket catch this weekend",
-          "datetime": 1797631117,
+          "headline": "Trump thanks Musk, Dells, Anthropic co-founder for Account contributions",
+          "datetime": 1797888548,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html"
+          "url": "https://finance.yahoo.com/video/trump-thanks-musk-dells-anthropic-co-founder-for-account-contributions-202149116.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 5.16,
-        "d": 0.48,
-        "dp": 10.2564,
-        "regular": 5.16,
-        "reg_d": 0.48,
-        "reg_dp": 10.2564,
+        "c": 5.17,
+        "d": 0.02,
+        "dp": 0.3883,
+        "regular": 5.15,
+        "reg_d": 0.47,
+        "reg_dp": 10.0427,
         "pre": null,
-        "post": null,
+        "post": 5.17,
         "prev_close": 4.68,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Ondas Climbs 5% After Its DZYNE Unit Wins a $500 Million Army Counter-Drone Contract, but the Stock Is Still Down 55% in 2026",
-          "datetime": 1797631117,
+          "headline": "What Next For Ondas Stock After The Jump?",
+          "datetime": 1797888548,
           "source": "Yahoo Finance",
-          "url": "https://247wallst.com/investing/2026/12/18/ondas-climbs-5-after-its-dzyne-unit-wins-a-500-million-army-counter-drone-contract-but-the-stock-is-still-down-55-in-2026/"
+          "url": "https://www.trefis.com/stock/onds/articles/637315/what-next-for-ondas-stock-after-the-jump/2026-12-21"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 207.25,
-        "d": 2.99,
-        "dp": 1.4638,
-        "regular": 207.25,
-        "reg_d": 2.99,
-        "reg_dp": 1.4638,
+        "c": 206.5,
+        "d": -0.54,
+        "dp": -0.2608,
+        "regular": 207.04,
+        "reg_d": 2.78,
+        "reg_dp": 1.361,
         "pre": null,
-        "post": null,
+        "post": 206.5,
         "prev_close": 204.26,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "datetime": 1797631117,
+          "headline": "Palantir vs. Snowflake: The Rare Phenomenon That Revenue Trends Reveal to Investors About These AI Data Companies",
+          "datetime": 1797888548,
           "source": "Yahoo Finance",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo"
+          "url": "https://www.fool.com/coverage/charts/2026/12/21/palantir-vs-snowflake-the-rare-phenomenon-that-revenue-trends-reveal-to-investors-about-these-ai-data-companies/"
         }
       ]
     },
