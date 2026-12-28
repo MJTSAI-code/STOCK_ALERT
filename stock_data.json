@@ -1,6 +1,6 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-28T21:42:36.096874+08:00",
+  "updated_at": "2026-12-28T21:52:38.792242+08:00",
   "next_update_at": "2026-12-28T14:30:00Z",
   "stocks": [
     "MSFT",
@@ -19,13 +19,13 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 463.76,
-        "d": -2.87,
-        "dp": -0.615,
+        "c": 464.96,
+        "d": -1.67,
+        "dp": -0.3579,
         "regular": 466.63,
         "reg_d": 6.42,
         "reg_dp": 1.395,
-        "pre": 463.76,
+        "pre": 464.96,
         "post": null,
         "prev_close": 460.21,
         "phase": "盤前"
@@ -42,13 +42,13 @@
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 139.4,
-        "d": -2.43,
-        "dp": -1.7133,
+        "c": 138.97,
+        "d": -2.86,
+        "dp": -2.0165,
         "regular": 141.83,
         "reg_d": 1.02,
         "reg_dp": 0.7244,
-        "pre": 139.4,
+        "pre": 138.97,
         "post": null,
         "prev_close": 140.81,
         "phase": "盤前"
@@ -65,13 +65,13 @@
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 79.2,
-        "d": -1.01,
-        "dp": -1.2592,
+        "c": 79.3,
+        "d": -0.91,
+        "dp": -1.1345,
         "regular": 80.26,
         "reg_d": 2.18,
         "reg_dp": 2.792,
-        "pre": 79.2,
+        "pre": 79.3,
         "post": null,
         "prev_close": 78.08,
         "phase": "盤前"
@@ -88,13 +88,13 @@
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 344.4,
-        "d": -3.82,
-        "dp": -1.097,
+        "c": 343.0,
+        "d": -5.22,
+        "dp": -1.4991,
         "regular": 348.11,
         "reg_d": -1.74,
         "reg_dp": -0.4974,
-        "pre": 344.4,
+        "pre": 343.0,
         "post": null,
         "prev_close": 349.85,
         "phase": "盤前"
@@ -111,13 +111,13 @@
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 155.64,
-        "d": -4.97,
-        "dp": -3.0937,
+        "c": 155.33,
+        "d": -5.28,
+        "dp": -3.2875,
         "regular": 160.61,
         "reg_d": -3.97,
         "reg_dp": -2.4122,
-        "pre": 155.64,
+        "pre": 155.33,
         "post": null,
         "prev_close": 164.58,
         "phase": "盤前"
@@ -134,13 +134,13 @@
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 739.58,
-        "d": -20.46,
-        "dp": -2.692,
+        "c": 722.67,
+        "d": -37.37,
+        "dp": -4.9168,
         "regular": 760.19,
         "reg_d": -10.84,
         "reg_dp": -1.4059,
-        "pre": 739.58,
+        "pre": 722.67,
         "post": null,
         "prev_close": 771.03,
         "phase": "盤前"
@@ -157,13 +157,13 @@
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 84.4,
-        "d": -3.06,
-        "dp": -3.5002,
+        "c": 82.86,
+        "d": -4.6,
+        "dp": -5.2591,
         "regular": 87.46,
         "reg_d": 0.14,
         "reg_dp": 0.1661,
-        "pre": 84.4,
+        "pre": 82.86,
         "post": null,
         "prev_close": 87.31,
         "phase": "盤前"
@@ -180,13 +180,13 @@
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 154.93,
-        "d": -0.22,
-        "dp": -0.1418,
+        "c": 155.2,
+        "d": 0.05,
+        "dp": 0.0322,
         "regular": 155.15,
         "reg_d": 0.24,
         "reg_dp": 0.1549,
-        "pre": 154.93,
+        "pre": 155.2,
         "post": null,
         "prev_close": 154.91,
         "phase": "盤前"
@@ -205,7 +205,7 @@
       "quote": {
         "c": 5.14,
         "d": -0.03,
-        "dp": -0.5822,
+        "dp": -0.5803,
         "regular": 5.17,
         "reg_d": 0.47,
         "reg_dp": 10.0,
@@ -226,13 +226,13 @@
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 205.72,
-        "d": -2.44,
-        "dp": -1.1708,
+        "c": 206.59,
+        "d": -1.57,
+        "dp": -0.7542,
         "regular": 208.16,
         "reg_d": 0.33,
         "reg_dp": 0.1588,
-        "pre": 205.72,
+        "pre": 206.59,
         "post": null,
         "prev_close": 207.83,
         "phase": "盤前"
