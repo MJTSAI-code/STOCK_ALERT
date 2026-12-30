@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2026-12-31T04:52:39.351643+08:00",
-  "next_update_at": "2026-12-30T21:00:00Z",
+  "updated_at": "2026-12-31T05:58:37.830926+08:00",
+  "next_update_at": "2026-12-30T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,184 +19,184 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 461.96,
-        "d": 0.12,
-        "dp": 0.026,
-        "regular": 461.96,
-        "reg_d": 0.12,
-        "reg_dp": 0.026,
+        "c": 461.99,
+        "d": -0.18,
+        "dp": -0.038,
+        "regular": 462.17,
+        "reg_d": 0.33,
+        "reg_dp": 0.0715,
         "pre": null,
-        "post": null,
+        "post": 461.99,
         "prev_close": 461.84,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Can Oracle survive its massive AI bet?",
-          "datetime": 1798581517,
+          "headline": "Microsoft's AI chief makes 15 bold predictions for 2027",
+          "datetime": 1798667917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html"
+          "url": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 136.91,
-        "d": -3.2,
-        "dp": -2.2821,
-        "regular": 136.91,
-        "reg_d": -3.2,
-        "reg_dp": -2.2821,
+        "c": 136.19,
+        "d": -0.48,
+        "dp": -0.35,
+        "regular": 136.67,
+        "reg_d": -3.44,
+        "reg_dp": -2.4552,
         "pre": null,
-        "post": null,
+        "post": 136.19,
         "prev_close": 140.11,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts",
-          "datetime": 1798581517,
+          "headline": "In a record year for inflows, who were 2026's biggest ETF winners?",
+          "datetime": 1798667917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/new-years-investing-resolutions-openai-revenue-problems-and-disneys-healthcare-cuts-184446786.html"
+          "url": "https://finance.yahoo.com/video/in-a-record-year-for-inflows-who-were-2026s-biggest-etf-winners-142053913.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 81.1,
-        "d": 0.85,
-        "dp": 1.0592,
-        "regular": 81.1,
-        "reg_d": 0.85,
-        "reg_dp": 1.0592,
+        "c": 80.88,
+        "d": -0.14,
+        "dp": -0.1706,
+        "regular": 81.02,
+        "reg_d": 0.77,
+        "reg_dp": 0.9595,
         "pre": null,
-        "post": null,
+        "post": 80.88,
         "prev_close": 80.25,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "The SaaSpocalypse isn't over. It's just gone into stealth mode",
-          "datetime": 1798581517,
+          "headline": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
+          "datetime": 1798667917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html"
+          "url": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 342.14,
-        "d": -0.45,
-        "dp": -0.1299,
-        "regular": 342.14,
-        "reg_d": -0.44,
-        "reg_dp": -0.1299,
+        "c": 341.36,
+        "d": -0.02,
+        "dp": -0.0063,
+        "regular": 341.38,
+        "reg_d": -1.21,
+        "reg_dp": -0.3532,
         "pre": null,
-        "post": null,
+        "post": 341.36,
         "prev_close": 342.59,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
-          "datetime": 1798581517,
+          "headline": "Musk: SpaceX’s Smaller Grok Is “Insanely Fast.” Anthropic’s Cheaper Sonnet Is the Obvious Target",
+          "datetime": 1798667917,
           "source": "Yahoo Finance",
-          "url": "https://www.tikr.com/blog/trump-almost-all-chips-are-made-in-china-taiwan-heres-the-downside-scenario-for-tsmc-and-nvidia?ref=yahoofinance&tlnk=yf-261229-ffpm33m9"
+          "url": "https://www.tikr.com/blog/musk-spacexs-smaller-grok-is-insanely-fast-anthropics-cheaper-sonnet-is-the-obvious-target?ref=yahoofinance&tlnk=yf-261230-3j7229x4"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 157.89,
-        "d": -1.73,
-        "dp": -1.0838,
-        "regular": 157.89,
-        "reg_d": -1.73,
-        "reg_dp": -1.0838,
+        "c": 157.96,
+        "d": 0.0,
+        "dp": 0.0,
+        "regular": 157.96,
+        "reg_d": -1.66,
+        "reg_dp": -1.04,
         "pre": null,
-        "post": null,
+        "post": 157.96,
         "prev_close": 159.62,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
-          "datetime": 1798581517,
+          "headline": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
+          "datetime": 1798667917,
           "source": "Yahoo Finance",
-          "url": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/"
+          "url": "https://247wallst.com/investing/2026/12/30/nvidias-ai-chip-dominance-faces-a-2027-inference-test/"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 697.83,
-        "d": -14.52,
-        "dp": -2.0383,
-        "regular": 697.83,
-        "reg_d": -14.52,
-        "reg_dp": -2.0383,
+        "c": 696.27,
+        "d": -1.95,
+        "dp": -0.2795,
+        "regular": 698.22,
+        "reg_d": -14.13,
+        "reg_dp": -1.9836,
         "pre": null,
-        "post": null,
+        "post": 696.27,
         "prev_close": 712.35,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
-          "datetime": 1798581517,
+          "headline": "Apple's memory costs are surging — why that's a warning for Micron and Samsung",
+          "datetime": 1798667917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+          "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 85.53,
-        "d": -0.99,
-        "dp": -1.15,
-        "regular": 85.53,
-        "reg_d": -0.99,
-        "reg_dp": -1.15,
+        "c": 85.59,
+        "d": 0.04,
+        "dp": 0.0518,
+        "regular": 85.55,
+        "reg_d": -0.97,
+        "reg_dp": -1.1211,
         "pre": null,
-        "post": null,
+        "post": 85.59,
         "prev_close": 86.52,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "The biggest stock winners of 2026",
-          "datetime": 1798581517,
+          "headline": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
+          "datetime": 1798667917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html"
+          "url": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 150.81,
-        "d": -3.7,
-        "dp": -2.3916,
-        "regular": 150.81,
-        "reg_d": -3.69,
-        "reg_dp": -2.3916,
+        "c": 150.61,
+        "d": -0.39,
+        "dp": -0.2583,
+        "regular": 151.0,
+        "reg_d": -3.5,
+        "reg_dp": -2.2654,
         "pre": null,
-        "post": null,
+        "post": 150.61,
         "prev_close": 154.5,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "The AI trade has swallowed the stock market. Investors are barely noticing — yet.",
-          "datetime": 1798581517,
+          "headline": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
+          "datetime": 1798667917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html"
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
         }
       ]
     },
@@ -204,45 +204,45 @@
       "name": "Ondas Inc",
       "quote": {
         "c": 4.88,
-        "d": -0.09,
-        "dp": -1.9076,
-        "regular": 4.88,
-        "reg_d": -0.1,
-        "reg_dp": -1.9076,
+        "d": -0.01,
+        "dp": -0.2045,
+        "regular": 4.89,
+        "reg_d": -0.09,
+        "reg_dp": -1.8072,
         "pre": null,
-        "post": null,
+        "post": 4.88,
         "prev_close": 4.98,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Why Is Ondas (ONDS) Asking Investors To Watch Its $15 Million IRONWAVE Order?",
-          "datetime": 1798581517,
+          "headline": "Why Ondas Stock Hinges On March Margin Results",
+          "datetime": 1798667917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ondas-onds-asking-investors-170734864.html"
+          "url": "https://www.trefis.com/stock/onds/articles/640307/ondas-stock-isn-t-a-buy-until-its-margin-recovers/2026-12-30"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 212.85,
-        "d": 4.32,
-        "dp": 2.0716,
-        "regular": 212.85,
-        "reg_d": 4.32,
-        "reg_dp": 2.0716,
+        "c": 213.02,
+        "d": 0.1,
+        "dp": 0.0461,
+        "regular": 212.92,
+        "reg_d": 4.39,
+        "reg_dp": 2.1052,
         "pre": null,
-        "post": null,
+        "post": 213.02,
         "prev_close": 208.53,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Michael Burry Is Shorting Palantir Stock Again at a $500 Billion Valuation",
-          "datetime": 1798581517,
+          "headline": "Learn Why The Bull Case For Palantir Stock Could Change Following Guidance Raise",
+          "datetime": 1798667917,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorting-palantir-stock-210447974.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-palantir-210927655.html"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-30",
+    "morning": "2026-12-31",
     "evening": "2026-12-30"
   }
 }
