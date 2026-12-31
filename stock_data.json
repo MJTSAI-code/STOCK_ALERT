@@ -1,7 +1,7 @@
 {
   "name": "美股盤前情報資料庫",
-  "updated_at": "2027-01-01T04:52:37.255737+08:00",
-  "next_update_at": "2026-12-31T21:00:00Z",
+  "updated_at": "2027-01-01T05:58:46.824412+08:00",
+  "next_update_at": "2026-12-31T22:30:00Z",
   "stocks": [
     "MSFT",
     "NVDA",
@@ -19,230 +19,230 @@
     "MSFT": {
       "name": "Microsoft Corporation",
       "quote": {
-        "c": 456.25,
-        "d": -5.92,
-        "dp": -1.2809,
-        "regular": 456.25,
-        "reg_d": -5.92,
-        "reg_dp": -1.2809,
+        "c": 456.56,
+        "d": -0.75,
+        "dp": -0.164,
+        "regular": 457.31,
+        "reg_d": -4.86,
+        "reg_dp": -1.0516,
         "pre": null,
-        "post": null,
+        "post": 456.56,
         "prev_close": 462.17,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Microsoft's AI chief makes 15 bold predictions for 2027",
-          "datetime": 1798667917,
+          "headline": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+          "datetime": 1798754326,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html"
+          "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html"
         }
       ]
     },
     "NVDA": {
       "name": "NVIDIA Corporation",
       "quote": {
-        "c": 134.26,
-        "d": -2.4,
-        "dp": -1.7597,
-        "regular": 134.26,
-        "reg_d": -2.41,
-        "reg_dp": -1.7597,
+        "c": 134.95,
+        "d": 0.1,
+        "dp": 0.0754,
+        "regular": 134.85,
+        "reg_d": -1.82,
+        "reg_dp": -1.3317,
         "pre": null,
-        "post": null,
+        "post": 134.95,
         "prev_close": 136.67,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "In a record year for inflows, who were 2026's biggest ETF winners?",
-          "datetime": 1798667917,
+          "headline": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+          "datetime": 1798754326,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/in-a-record-year-for-inflows-who-were-2026s-biggest-etf-winners-142053913.html"
+          "url": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html"
         }
       ]
     },
     "NOW": {
       "name": "ServiceNow, Inc.",
       "quote": {
-        "c": 81.41,
-        "d": 0.39,
-        "dp": 0.4814,
-        "regular": 81.41,
-        "reg_d": 0.39,
-        "reg_dp": 0.4814,
+        "c": 81.3,
+        "d": -0.33,
+        "dp": -0.4043,
+        "regular": 81.63,
+        "reg_d": 0.61,
+        "reg_dp": 0.7529,
         "pre": null,
-        "post": null,
+        "post": 81.3,
         "prev_close": 81.02,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
-          "datetime": 1798667917,
+          "headline": "What Moved BlackBerry Stock On Wednesday?",
+          "datetime": 1798754326,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html"
+          "url": "https://www.trefis.com/stock/bb/articles/640807/what-moved-blackberry-stock-on-wednesday/2026-12-31"
         }
       ]
     },
     "TSM": {
       "name": "Taiwan Semiconductor Manufactur",
       "quote": {
-        "c": 338.12,
-        "d": -3.26,
-        "dp": -0.9535,
-        "regular": 338.12,
-        "reg_d": -3.25,
-        "reg_dp": -0.9535,
+        "c": 339.0,
+        "d": -0.09,
+        "dp": -0.0265,
+        "regular": 339.09,
+        "reg_d": -2.29,
+        "reg_dp": -0.6708,
         "pre": null,
-        "post": null,
+        "post": 339.0,
         "prev_close": 341.38,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Musk: SpaceX’s Smaller Grok Is “Insanely Fast.” Anthropic’s Cheaper Sonnet Is the Obvious Target",
-          "datetime": 1798667917,
+          "headline": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+          "datetime": 1798754326,
           "source": "Yahoo Finance",
-          "url": "https://www.tikr.com/blog/musk-spacexs-smaller-grok-is-insanely-fast-anthropics-cheaper-sonnet-is-the-obvious-target?ref=yahoofinance&tlnk=yf-261230-3j7229x4"
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html"
         }
       ]
     },
     "MRVL": {
       "name": "Marvell Technology, Inc.",
       "quote": {
-        "c": 154.01,
-        "d": -3.95,
-        "dp": -2.5006,
-        "regular": 154.01,
-        "reg_d": -3.95,
-        "reg_dp": -2.5006,
+        "c": 155.38,
+        "d": -0.16,
+        "dp": -0.1053,
+        "regular": 155.54,
+        "reg_d": -2.42,
+        "reg_dp": -1.532,
         "pre": null,
-        "post": null,
+        "post": 155.38,
         "prev_close": 157.96,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
-          "datetime": 1798667917,
+          "headline": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+          "datetime": 1798754326,
           "source": "Yahoo Finance",
-          "url": "https://247wallst.com/investing/2026/12/30/nvidias-ai-chip-dominance-faces-a-2027-inference-test/"
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html"
         }
       ]
     },
     "MU": {
       "name": "Micron Technology, Inc.",
       "quote": {
-        "c": 677.02,
-        "d": -21.2,
-        "dp": -3.0363,
-        "regular": 677.02,
-        "reg_d": -21.2,
-        "reg_dp": -3.0363,
+        "c": 677.5,
+        "d": -2.53,
+        "dp": -0.372,
+        "regular": 680.03,
+        "reg_d": -18.19,
+        "reg_dp": -2.6052,
         "pre": null,
-        "post": null,
+        "post": 677.5,
         "prev_close": 698.22,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Apple's memory costs are surging — why that's a warning for Micron and Samsung",
-          "datetime": 1798667917,
+          "headline": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
+          "datetime": 1798754326,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html"
+          "url": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg"
         }
       ]
     },
     "SNDK": {
       "name": "Sandisk Corporation",
       "quote": {
-        "c": 83.16,
-        "d": -2.39,
-        "dp": -2.7937,
-        "regular": 83.16,
-        "reg_d": -2.39,
-        "reg_dp": -2.7937,
+        "c": 83.65,
+        "d": -0.12,
+        "dp": -0.1432,
+        "regular": 83.77,
+        "reg_d": -1.78,
+        "reg_dp": -2.0807,
         "pre": null,
-        "post": null,
+        "post": 83.65,
         "prev_close": 85.55,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
-          "datetime": 1798667917,
+          "headline": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+          "datetime": 1798754326,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html"
+          "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html"
         }
       ]
     },
     "SPCX": {
       "name": "Space Exploration Technologies",
       "quote": {
-        "c": 151.61,
-        "d": 0.61,
-        "dp": 0.404,
-        "regular": 151.61,
-        "reg_d": 0.61,
-        "reg_dp": 0.404,
+        "c": 152.47,
+        "d": 0.14,
+        "dp": 0.0886,
+        "regular": 152.34,
+        "reg_d": 1.34,
+        "reg_dp": 0.8874,
         "pre": null,
-        "post": null,
+        "post": 152.47,
         "prev_close": 151.0,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-          "datetime": 1798667917,
+          "headline": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other",
+          "datetime": 1798754326,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rklb-lunr-cathie-wood-loads-215101813.html"
         }
       ]
     },
     "ONDS": {
       "name": "Ondas Inc",
       "quote": {
-        "c": 4.78,
-        "d": -0.11,
-        "dp": -2.3517,
-        "regular": 4.78,
-        "reg_d": -0.11,
-        "reg_dp": -2.3517,
+        "c": 4.8,
+        "d": -0.03,
+        "dp": -0.5756,
+        "regular": 4.83,
+        "reg_d": -0.06,
+        "reg_dp": -1.227,
         "pre": null,
-        "post": null,
+        "post": 4.8,
         "prev_close": 4.89,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Why Ondas Stock Hinges On March Margin Results",
-          "datetime": 1798667917,
+          "headline": "Looking for Triple-Digit Upside? These Two Mid-Cap ‘Strong Buy’ Stocks Fit the Bill, Say Top Analysts",
+          "datetime": 1798754326,
           "source": "Yahoo Finance",
-          "url": "https://www.trefis.com/stock/onds/articles/640307/ondas-stock-isn-t-a-buy-until-its-margin-recovers/2026-12-30"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/looking-triple-digit-upside-two-190000890.html"
         }
       ]
     },
     "PLTR": {
       "name": "Palantir Technologies Inc.",
       "quote": {
-        "c": 210.79,
-        "d": -2.13,
-        "dp": -1.0003,
-        "regular": 210.79,
-        "reg_d": -2.13,
-        "reg_dp": -1.0003,
+        "c": 209.63,
+        "d": -0.91,
+        "dp": -0.4322,
+        "regular": 210.54,
+        "reg_d": -2.38,
+        "reg_dp": -1.1178,
         "pre": null,
-        "post": null,
+        "post": 209.63,
         "prev_close": 212.92,
-        "phase": "正式盤"
+        "phase": "盤後"
       },
       "news": [
         {
-          "headline": "Learn Why The Bull Case For Palantir Stock Could Change Following Guidance Raise",
-          "datetime": 1798667917,
+          "headline": "Palantir stock closes at a record high, up 20% this year",
+          "datetime": 1798754326,
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-palantir-210927655.html"
+          "url": "https://finance.yahoo.com/video/palantir-stock-closes-at-a-record-high-up-20-this-year-144127963.html"
         }
       ]
     },
@@ -271,7 +271,7 @@
     }
   },
   "alert_sent": {
-    "morning": "2026-12-31",
+    "morning": "2027-01-01",
     "evening": "2026-12-31"
   }
 }
